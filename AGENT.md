@@ -50,7 +50,7 @@ Vite 8、React 19、TypeScript、Tailwind 4、shadcn/ui（Radix，组件在 `web
 - 默认游客。左下角显示「游客 / 未登录」。菜单：登录和注册都是弹窗，不离开当前页。注册成功后关掉注册框并打开登录框。点关闭可随时关掉，失败也不跳转。没有 `/$lang/sign-up` 页面，中英都一样。登录页、双栏登录页、忘记密码页上的注册入口也是这个弹窗。
 - 登录后左下角变成名字和邮箱。菜单：个人资料（`/$lang/settings`）、退出登录。
 - 退出：清 `auth-store` 和 token cookie。普通页面停在原地并回到游客。当前页去掉语言前缀后，命中 `siteConfig.memberOnlyPrefixes`（现在只有 `/settings`）则回该语言首页。
-- `/$lang/sign-in` 页面保留，给直接访问和以后的 OAuth。弹窗复用 `UserAuthForm`，传入 `onSuccess` 时不跳转。
+- `/$lang/sign-in` 页面保留，给直接访问。弹窗复用 `UserAuthForm`，传入 `onSuccess` 时不跳转。登录接 Go 之后，浏览器仍不跳转到 Casdoor。
 
 侧栏里的 Settings 入口已删。设置页路由还在。
 
@@ -77,7 +77,7 @@ Vite 8、React 19、TypeScript、Tailwind 4、shadcn/ui（Radix，组件在 `web
 
 Go 服务以后一次返回登录和注册两块配置（来自 `GET /api/get-application?id=admin/{应用名}`，再裁剪）。测试阶段不调 Go，前端用同一份数据结构 mock。当前 mock 按 `kmemberapp` 的真实配置填。页面不请求 `get-application`。
 
-发验证码和提交注册由浏览器直接调 Casdoor，不再经 Go 转发。Client Secret 不进配置、不进页面。Casdoor 须允许本站跨域访问这些接口。
+发验证码和提交注册由浏览器直接调 Casdoor，不再经 Go 转发。Client Secret 不进配置、不进页面。Casdoor 须允许本站跨域访问这些注册接口。登录不走这条路，见下面「登录」。
 
 配置形状：
 
@@ -96,7 +96,16 @@ Go 服务以后一次返回登录和注册两块配置（来自 `GET /api/get-ap
 - 提交：`POST {endpoint}/api/signup`，带 `organization`、`application`、表单字段和 `emailCode` 或 `phoneCode`。成功失败只展示 Casdoor 的返回。
 - 官方 Go SDK 的 `AddUser`、`SendEmail`、`SendSms` 不能用来做公开注册。`AddUser` 是管理员建号；后两个不生成注册要核的验证码。
 
-登录页以后只读 `signin`。应用或组织的 `disableSignin` 任一为真，只提示不允许登录。用哪种方式看 `signinMethods`，不看旧字段 `enablePassword`、`enableCodeSignin`。`rule` 为 `Hide password` 或 `Hide-Password` 表示该方式关闭；`All` 表示可用。`kmemberapp` 现在密码和验证码都是 `All`，WebAuthn 和 Face ID 的 `rule` 为 `None`，自定义登录页不提供。验证码登录发码时 `method=login`。忘记密码看登录项 `Forgot password?` 的 `visible`，关掉后 Casdoor 会拒绝重置发码。
+### 登录
+
+登录过程中浏览器不访问 Casdoor，只和 Go 通信。Go 再访问 Casdoor。
+
+1. 用户在本站输入用户名和密码，浏览器把它们交给 Go。
+2. Go 用该应用的 Client ID 和 Client Secret，向 `{endpoint}/api/login/oauth/access_token` 提交 `grant_type=password`、用户名和密码。
+3. Casdoor 返回 `access_token`。Go 验证这个 token，确认用户，写下本站的登录 cookie。
+4. 之后浏览器只带这张 cookie 访问 Go。Go 凭 cookie 识别用户、判断权限。
+
+Client Secret 只在 Go 上。前端不换 token，也不保存权限。当前登录弹窗仍是本地 mock，这条还没接上。
 
 `signinItems` 里的 Logo、语言、返回按钮是官方登录页装饰，不放进本站这份配置。社交登录这次不做。
 

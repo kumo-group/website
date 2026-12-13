@@ -1,0 +1,491 @@
+=== PUBLIC ASSETS ===
+web/public/Kumo_icon.png | 20091 bytes | sha256:7f1e83f91648
+web/public/Kumo_icon.svg | 5810 bytes | sha256:393ec8119ab2
+web/public/Kumo_icon_dark.png | 19995 bytes | sha256:684eb333b927
+web/public/Kumo_icon_dark.svg | 5757 bytes | sha256:899724170102
+web/public/Kumo_icon_white.png | 16133 bytes | sha256:fc922a4d5d35
+web/public/Kumo_icon_white.svg | 5757 bytes | sha256:fa42a8ad40eb
+web/public/Kumo_logo_A.svg | 11483 bytes | sha256:46c0ef95b808
+web/public/Kumo_logo_A_dark.png | 21540 bytes | sha256:0b092ef2aa3d
+web/public/Kumo_logo_A_dark.svg | 11483 bytes | sha256:2d2937305f47
+web/public/Kumo_logo_B.png | 23008 bytes | sha256:d0ccf98d2c59
+web/public/Kumo_logo_B.svg | 11483 bytes | sha256:f1f59d0586a7
+web/public/Kumo_logo_B_dark.png | 20141 bytes | sha256:1ee5dc139dfd
+web/public/Kumo_logo_B_dark.svg | 11483 bytes | sha256:68e5784a5b84
+web/public/Kumo_logo_C.png | 21315 bytes | sha256:1eb205bee030
+web/public/Kumo_logo_C.svg | 11482 bytes | sha256:31f60ff47cc6
+web/public/Kumo_logo_C_dark.png | 18327 bytes | sha256:5a6618ce251f
+web/public/Kumo_logo_C_dark.svg | 11482 bytes | sha256:6c9b8010cde8
+web/public/images/favicon.png | 494 bytes | sha256:44b38ce62fb7
+web/public/images/favicon.svg | 520 bytes | sha256:1813947801e0
+web/public/images/favicon_light.png | 247 bytes | sha256:9c5aa10037f8
+web/public/images/favicon_light.svg | 1013 bytes | sha256:f862ce1ce7b9
+web/public/images/kasdoor/LICENSE | 11357 bytes | sha256:c71d239df917
+web/public/images/kasdoor/brand/favicon.ico | 14918 bytes | sha256:105d5d7c0dcd
+web/public/images/kasdoor/brand/favicon.png | 9116 bytes | sha256:97901d73009b
+web/public/images/kasdoor/brand/favicon_w.png | 11076 bytes | sha256:78751f172c96
+web/public/images/kasdoor/brand/kumo_logo.svg | 54789 bytes | sha256:a4fb876a00bc
+web/public/images/kasdoor/brand/kumo_logo_d1185x256.png | 41935 bytes | sha256:494b071bc849
+web/public/images/kasdoor/brand/kumo_logo_k1185x256.png | 35210 bytes | sha256:72a5aa8b13de
+web/public/images/kasdoor/brand/logo.png | 47805 bytes | sha256:241033de2ea3
+web/public/images/kasdoor/brand/logo192.png | 9039 bytes | sha256:8eebfc111ceb
+web/public/images/kasdoor/brand/logo512.png | 38216 bytes | sha256:2a76f4f687d4
+web/public/images/kasdoor/illustrations/admin.webp | 78100 bytes | sha256:b86e1d731883
+web/public/images/kasdoor/illustrations/applications.png | 123644 bytes | sha256:4805353ab5ec
+web/public/images/kasdoor/illustrations/mfa_radius.png | 23095 bytes | sha256:9d9b6daf39e4
+web/public/images/kasdoor/illustrations/organizations.png | 194260 bytes | sha256:a545f2fe0b2b
+web/public/images/kasdoor/illustrations/photo.jpg | 3172 bytes | sha256:d88bafbb2e75
+web/public/images/kasdoor/illustrations/providers.png | 137070 bytes | sha256:f8f136ba8895
+web/public/images/kasdoor/illustrations/users.png | 116717 bytes | sha256:d3d81e318996
+web/public/images/kasdoor/logos/Kumo_icon.png | 20091 bytes | sha256:7f1e83f91648
+web/public/images/kasdoor/logos/Kumo_icon.svg | 5810 bytes | sha256:393ec8119ab2
+web/public/images/kasdoor/logos/Kumo_icon_dark.png | 19995 bytes | sha256:684eb333b927
+web/public/images/kasdoor/logos/Kumo_icon_dark.svg | 5757 bytes | sha256:899724170102
+web/public/images/kasdoor/logos/Kumo_icon_white.png | 16133 bytes | sha256:fc922a4d5d35
+web/public/images/kasdoor/logos/Kumo_icon_white.svg | 5757 bytes | sha256:fa42a8ad40eb
+web/public/images/kasdoor/logos/Kumo_logo_A.png | 24264 bytes | sha256:012456497e3c
+web/public/images/kasdoor/logos/Kumo_logo_A.svg | 11483 bytes | sha256:46c0ef95b808
+web/public/images/kasdoor/logos/Kumo_logo_A_dark.png | 21540 bytes | sha256:0b092ef2aa3d
+web/public/images/kasdoor/logos/Kumo_logo_A_dark.svg | 11483 bytes | sha256:2d2937305f47
+web/public/images/kasdoor/logos/Kumo_logo_B.png | 23008 bytes | sha256:d0ccf98d2c59
+web/public/images/kasdoor/logos/Kumo_logo_B.svg | 11483 bytes | sha256:f1f59d0586a7
+web/public/images/kasdoor/logos/Kumo_logo_B_dark.png | 20141 bytes | sha256:1ee5dc139dfd
+web/public/images/kasdoor/logos/Kumo_logo_B_dark.svg | 11483 bytes | sha256:68e5784a5b84
+web/public/images/kasdoor/logos/Kumo_logo_C.png | 21315 bytes | sha256:1eb205bee030
+web/public/images/kasdoor/logos/Kumo_logo_C.svg | 11482 bytes | sha256:31f60ff47cc6
+web/public/images/kasdoor/logos/Kumo_logo_C_dark.png | 18327 bytes | sha256:5a6618ce251f
+web/public/images/kasdoor/logos/Kumo_logo_C_dark.svg | 11482 bytes | sha256:6c9b8010cde8
+web/public/images/kasdoor/manifest.json | 7437 bytes | sha256:c7775b3c9cfc
+web/public/images/kasdoor/ui/avatar.png | 38601 bytes | sha256:0a31f7c2f559
+web/public/images/kasdoor/ui/captcha_default.png | 19056 bytes | sha256:2eb1d67b76ab
+web/public/images/kasdoor/ui/email_default.png | 11920 bytes | sha256:5a50c9e1b3be
+web/public/images/kasdoor/ui/no_portrait.png | 866 bytes | sha256:90fdc7390941
+web/public/images/shadcn-admin.png | 279656 bytes | sha256:3612a02a666d
+web/public/kumo_logo_a.png | 24264 bytes | sha256:012456497e3c
+
+=== BRAND REFERENCES ===
+web/src/assets/brand-icons/icon-discord.tsx:20: <title>Discord</title>
+web/src/assets/brand-icons/icon-docker.tsx:20: <title>Docker</title>
+web/src/assets/brand-icons/icon-facebook.tsx:20: <title>Facebook</title>
+web/src/assets/brand-icons/icon-figma.tsx:20: <title>Figma</title>
+web/src/assets/brand-icons/icon-github.tsx:20: <title>GitHub</title>
+web/src/assets/brand-icons/icon-gitlab.tsx:20: <title>GitLab</title>
+web/src/assets/brand-icons/icon-gmail.tsx:20: <title>Gmail</title>
+web/src/assets/brand-icons/icon-medium.tsx:20: <title>Medium</title>
+web/src/assets/brand-icons/icon-notion.tsx:20: <title>Notion</title>
+web/src/assets/brand-icons/icon-skype.tsx:20: <title>Skype</title>
+web/src/assets/brand-icons/icon-slack.tsx:20: <title>Slack</title>
+web/src/assets/brand-icons/icon-stripe.tsx:20: <title>Stripe</title>
+web/src/assets/brand-icons/icon-telegram.tsx:20: <title>Telegram</title>
+web/src/assets/brand-icons/icon-trello.tsx:20: <title>Trello</title>
+web/src/assets/brand-icons/icon-whatsapp.tsx:20: <title>WhatsApp</title>
+web/src/assets/brand-icons/icon-zoom.tsx:20: <title>Zoom</title>
+web/src/assets/logo.tsx:4: export function Logo({ className, ...props }: SVGProps<SVGSVGElement>) {
+web/src/assets/logo.tsx:7: id='shadcn-admin-logo'
+web/src/assets/logo.tsx:20: <title>Shadcn-Admin</title>
+web/src/components/command-menu.tsx:38: <CommandGroup key={group.title} heading={group.title}>
+web/src/components/command-menu.tsx:44: value={navItem.title}
+web/src/components/command-menu.tsx:52: {navItem.title}
+web/src/components/command-menu.tsx:58: key={`${navItem.title}-${subItem.url}-${i}`}
+web/src/components/command-menu.tsx:59: value={`${navItem.title}-${subItem.url}`}
+web/src/components/command-menu.tsx:67: {navItem.title} <ChevronRight /> {subItem.title}
+web/src/components/config-drawer.tsx:25: SheetTitle,
+web/src/components/config-drawer.tsx:57: <SheetTitle>Theme Settings</SheetTitle>
+web/src/components/config-drawer.tsx:82: function SectionTitle({
+web/src/components/config-drawer.tsx:83: title,
+web/src/components/config-drawer.tsx:89: title: string
+web/src/components/config-drawer.tsx:103: {title}
+web/src/components/config-drawer.tsx:179: <SectionTitle
+web/src/components/config-drawer.tsx:180: title='Theme'
+web/src/components/config-drawer.tsx:223: <SectionTitle
+web/src/components/config-drawer.tsx:224: title='Sidebar'
+web/src/components/config-drawer.tsx:271: <SectionTitle
+web/src/components/config-drawer.tsx:272: title='Layout'
+web/src/components/config-drawer.tsx:325: <SectionTitle
+web/src/components/config-drawer.tsx:326: title='Direction'
+web/src/components/confirm-dialog.test.tsx:8: it('renders title, description, and default buttons', async () => {
+web/src/components/confirm-dialog.test.tsx:13: title='Delete item'
+web/src/components/confirm-dialog.test.tsx:39: title='Sign out'
+web/src/components/confirm-dialog.test.tsx:56: title='Danger'
+web/src/components/confirm-dialog.test.tsx:74: title='Loading'
+web/src/components/confirm-dialog.test.tsx:92: title='Delete'
+web/src/components/confirm-dialog.test.tsx:113: title='Delete tasks'
+web/src/components/confirm-dialog.test.tsx:141: title='Delete'
+web/src/components/confirm-dialog.test.tsx:171: title='Delete'
+web/src/components/confirm-dialog.test.tsx:201: title='Delete'
+web/src/components/confirm-dialog.tsx:9: AlertDialogTitle,
+web/src/components/confirm-dialog.tsx:16: title: React.ReactNode
+web/src/components/confirm-dialog.tsx:32: title,
+web/src/components/confirm-dialog.tsx:49: <AlertDialogTitle>{title}</AlertDialogTitle>
+web/src/components/data-table/bulk-actions.tsx:167: title='Clear selection (Escape)'
+web/src/components/data-table/column-header.tsx:21: title: string
+web/src/components/data-table/column-header.tsx:26: title,
+web/src/components/data-table/column-header.tsx:30: return <div className={cn(className)}>{title}</div>
+web/src/components/data-table/column-header.tsx:42: <span>{title}</span>
+web/src/components/data-table/faceted-filter.tsx:25: title?: string
+web/src/components/data-table/faceted-filter.tsx:35: title,
+web/src/components/data-table/faceted-filter.tsx:46: {title}
+web/src/components/data-table/faceted-filter.tsx:84: <CommandInput placeholder={title} />
+web/src/components/data-table/toolbar.tsx:14: title: string
+web/src/components/data-table/toolbar.tsx:62: title={filter.title}
+web/src/components/layout/app-sidebar.tsx:9: // import { AppTitle } from './app-title'
+web/src/components/layout/app-sidebar.tsx:23: {/* Replace <TeamSwitch /> with the following <AppTitle />
+web/src/components/layout/app-sidebar.tsx:24: /* if you want to use the normal app title instead of TeamSwitch dropdown */}
+web/src/components/layout/app-sidebar.tsx:25: {/* <AppTitle /> */}
+web/src/components/layout/app-sidebar.tsx:29: <NavGroup key={props.title} {...props} />
+web/src/components/layout/app-title.tsx:12: export function AppTitle() {
+web/src/components/layout/authenticated-layout.tsx:28: { title: '行情数据', href: '/', isActive: pathname === '/' },
+web/src/components/layout/authenticated-layout.tsx:29: { title: '企业黄页', href: '/directory', isActive: pathname.startsWith('/directory') },
+web/src/components/layout/authenticated-layout.tsx:30: { title: '商机快讯', href: '/leads', isActive: pathname.startsWith('/leads') },
+web/src/components/layout/authenticated-layout.tsx:31: { title: '招标信息', href: '/tenders', isActive: pathname.startsWith('/tenders') },
+web/src/components/layout/authenticated-layout.tsx:32: { title: '数据分析', href: '/analytics', isActive: pathname.startsWith('/analytics') },
+web/src/components/layout/authenticated-layout.tsx:33: { title: '钢铁联盟', href: '/steel-alliance', isActive: pathname.startsWith('/steel-alliance') },
+web/src/components/layout/authenticated-layout.tsx:34: { title: '联系我们', href: '/contact', isActive: pathname.startsWith('/contact') },
+web/src/components/layout/data/sidebar-data.ts:36: logo: Command,
+web/src/components/layout/data/sidebar-data.ts:41: logo: GalleryVerticalEnd,
+web/src/components/layout/data/sidebar-data.ts:46: logo: AudioWaveform,
+web/src/components/layout/data/sidebar-data.ts:52: title: 'General',
+web/src/components/layout/data/sidebar-data.ts:55: title: 'Dashboard',
+web/src/components/layout/data/sidebar-data.ts:60: title: 'Tasks',
+web/src/components/layout/data/sidebar-data.ts:65: title: 'Apps',
+web/src/components/layout/data/sidebar-data.ts:70: title: 'Chats',
+web/src/components/layout/data/sidebar-data.ts:76: title: 'Users',
+web/src/components/layout/data/sidebar-data.ts:83: title: 'Pages',
+web/src/components/layout/data/sidebar-data.ts:86: title: 'Auth',
+web/src/components/layout/data/sidebar-data.ts:90: title: 'Sign In',
+web/src/components/layout/data/sidebar-data.ts:94: title: 'Sign In (2 Col)',
+web/src/components/layout/data/sidebar-data.ts:98: title: 'Sign Up',
+web/src/components/layout/data/sidebar-data.ts:102: title: 'Forgot Password',
+web/src/components/layout/data/sidebar-data.ts:106: title: 'OTP',
+web/src/components/layout/data/sidebar-data.ts:112: title: 'Errors',
+web/src/components/layout/data/sidebar-data.ts:116: title: 'Unauthorized',
+web/src/components/layout/data/sidebar-data.ts:121: title: 'Forbidden',
+web/src/components/layout/data/sidebar-data.ts:126: title: 'Not Found',
+web/src/components/layout/data/sidebar-data.ts:131: title: 'Internal Server Error',
+web/src/components/layout/data/sidebar-data.ts:136: title: 'Maintenance Error',
+web/src/components/layout/data/sidebar-data.ts:145: title: 'Other',
+web/src/components/layout/data/sidebar-data.ts:148: title: 'Settings',
+web/src/components/layout/data/sidebar-data.ts:152: title: 'Profile',
+web/src/components/layout/data/sidebar-data.ts:157: title: 'Account',
+web/src/components/layout/data/sidebar-data.ts:162: title: 'Appearance',
+web/src/components/layout/data/sidebar-data.ts:167: title: 'Notifications',
+web/src/components/layout/data/sidebar-data.ts:172: title: 'Display',
+web/src/components/layout/data/sidebar-data.ts:179: title: 'Help Center',
+web/src/components/layout/nav-group.tsx:36: export function NavGroup({ title, items }: NavGroupProps) {
+web/src/components/layout/nav-group.tsx:41: <SidebarGroupLabel>{title}</SidebarGroupLabel>
+web/src/components/layout/nav-group.tsx:44: const key = `${item.title}-${item.url}`
+web/src/components/layout/nav-group.tsx:72: tooltip={item.title}
+web/src/components/layout/nav-group.tsx:76: <span>{item.title}</span>
+web/src/components/layout/nav-group.tsx:100: <SidebarMenuButton tooltip={item.title}>
+web/src/components/layout/nav-group.tsx:102: <span>{item.title}</span>
+web/src/components/layout/nav-group.tsx:110: <SidebarMenuSubItem key={subItem.title}>
+web/src/components/layout/nav-group.tsx:117: <span>{subItem.title}</span>
+web/src/components/layout/nav-group.tsx:142: tooltip={item.title}
+web/src/components/layout/nav-group.tsx:146: <span>{item.title}</span>
+web/src/components/layout/nav-group.tsx:153: {item.title} {item.badge ? `(${item.badge})` : ''}
+web/src/components/layout/nav-group.tsx:157: <DropdownMenuItem key={`${sub.title}-${sub.url}`} asChild>
+web/src/components/layout/nav-group.tsx:163: <span className='max-w-52 text-wrap'>{sub.title}</span>
+web/src/components/layout/nav-user.tsx:7: LogOut,
+web/src/components/layout/nav-user.tsx:113: <LogOut />
+web/src/components/layout/sidebar-sponsors.tsx:3: function ShadcnblocksLogo() {
+web/src/components/layout/sidebar-sponsors.tsx:32: <ShadcnblocksLogo />
+web/src/components/layout/team-switcher.tsx:22: logo: React.ElementType
+web/src/components/layout/team-switcher.tsx:42: src='/images/kasdoor/brand/kumo_logo.svg'
+web/src/components/layout/team-switcher.tsx:43: alt='Kumo'
+web/src/components/layout/team-switcher.tsx:72: <team.logo className='size-4 shrink-0' />
+web/src/components/layout/top-nav.tsx:14: title: string
+web/src/components/layout/top-nav.tsx:36: {links.map(({ title, href, isActive, disabled }) => (
+web/src/components/layout/top-nav.tsx:37: <DropdownMenuItem key={`${title}-${href}`} asChild>
+web/src/components/layout/top-nav.tsx:43: {title}
+web/src/components/layout/top-nav.tsx:57: {links.map(({ title, href, isActive, disabled }) => (
+web/src/components/layout/top-nav.tsx:59: key={`${title}-${href}`}
+web/src/components/layout/top-nav.tsx:64: {title}
+web/src/components/layout/types.ts:11: logo: React.ElementType
+web/src/components/layout/types.ts:16: title: string
+web/src/components/layout/types.ts:34: title: string
+web/src/components/sign-out-dialog.tsx:30: title='Sign out'
+web/src/components/ui/alert-dialog.tsx:28: function AlertDialogOverlay({
+web/src/components/ui/alert-dialog.tsx:50: <AlertDialogOverlay />
+web/src/components/ui/alert-dialog.tsx:92: function AlertDialogTitle({
+web/src/components/ui/alert-dialog.tsx:95: }: React.ComponentProps<typeof AlertDialogPrimitive.Title>) {
+web/src/components/ui/alert-dialog.tsx:97: <AlertDialogPrimitive.Title
+web/src/components/ui/alert-dialog.tsx:98: data-slot='alert-dialog-title'
+web/src/components/ui/alert-dialog.tsx:145: AlertDialogOverlay,
+web/src/components/ui/alert-dialog.tsx:150: AlertDialogTitle,
+web/src/components/ui/alert.tsx:36: function AlertTitle({ className, ...props }: React.ComponentProps<'div'>) {
+web/src/components/ui/alert.tsx:39: data-slot='alert-title'
+web/src/components/ui/alert.tsx:65: export { Alert, AlertTitle, AlertDescription }
+web/src/components/ui/card.tsx:30: function CardTitle({ className, ...props }: React.ComponentProps<'div'>) {
+web/src/components/ui/card.tsx:33: data-slot='card-title'
+web/src/components/ui/card.tsx:87: CardTitle,
+web/src/components/ui/command.tsx:10: DialogTitle,
+web/src/components/ui/command.tsx:30: title = 'Command Palette',
+web/src/components/ui/command.tsx:37: title?: string
+web/src/components/ui/command.tsx:45: <DialogTitle>{title}</DialogTitle>
+web/src/components/ui/dialog.tsx:32: function DialogOverlay({
+web/src/components/ui/dialog.tsx:58: <DialogOverlay />
+web/src/components/ui/dialog.tsx:105: function DialogTitle({
+web/src/components/ui/dialog.tsx:108: }: React.ComponentProps<typeof DialogPrimitive.Title>) {
+web/src/components/ui/dialog.tsx:110: <DialogPrimitive.Title
+web/src/components/ui/dialog.tsx:111: data-slot='dialog-title'
+web/src/components/ui/dialog.tsx:138: DialogOverlay,
+web/src/components/ui/dialog.tsx:140: DialogTitle,
+web/src/components/ui/sheet.tsx:101: function SheetTitle({
+web/src/components/ui/sheet.tsx:104: }: React.ComponentProps<typeof SheetPrimitive.Title>) {
+web/src/components/ui/sheet.tsx:106: <SheetPrimitive.Title
+web/src/components/ui/sheet.tsx:107: data-slot='sheet-title'
+web/src/components/ui/sheet.tsx:134: SheetTitle,
+web/src/components/ui/sidebar.tsx:15: SheetTitle,
+web/src/components/ui/sidebar.tsx:196: <SheetTitle>Sidebar</SheetTitle>
+web/src/components/ui/sidebar.tsx:289: title='Toggle Sidebar'
+web/src/features/apps/data/apps.tsx:17: } from '@/assets/brand-icons'
+web/src/features/apps/data/apps.tsx:22: logo: <IconTelegram />,
+web/src/features/apps/data/apps.tsx:28: logo: <IconNotion />,
+web/src/features/apps/data/apps.tsx:34: logo: <IconFigma />,
+web/src/features/apps/data/apps.tsx:40: logo: <IconTrello />,
+web/src/features/apps/data/apps.tsx:46: logo: <IconSlack />,
+web/src/features/apps/data/apps.tsx:52: logo: <IconZoom />,
+web/src/features/apps/data/apps.tsx:58: logo: <IconStripe />,
+web/src/features/apps/data/apps.tsx:64: logo: <IconGmail />,
+web/src/features/apps/data/apps.tsx:70: logo: <IconMedium />,
+web/src/features/apps/data/apps.tsx:76: logo: <IconSkype />,
+web/src/features/apps/data/apps.tsx:82: logo: <IconDocker />,
+web/src/features/apps/data/apps.tsx:88: logo: <IconGithub />,
+web/src/features/apps/data/apps.tsx:94: logo: <IconGitlab />,
+web/src/features/apps/data/apps.tsx:100: logo: <IconDiscord />,
+web/src/features/apps/data/apps.tsx:106: logo: <IconWhatsapp />,
+web/src/features/apps/index.tsx:146: {app.logo}
+web/src/features/auth/auth-layout.tsx:1: import { Logo } from '@/assets/logo'
+web/src/features/auth/auth-layout.tsx:12: <Logo className='me-2' />
+web/src/features/auth/forgot-password/index.tsx:8: CardTitle,
+web/src/features/auth/forgot-password/index.tsx:18: <CardTitle className='text-lg tracking-tight'>
+web/src/features/auth/forgot-password/index.tsx:20: </CardTitle>
+web/src/features/auth/otp/index.tsx:8: CardTitle,
+web/src/features/auth/otp/index.tsx:18: <CardTitle className='text-base tracking-tight'>
+web/src/features/auth/otp/index.tsx:20: </CardTitle>
+web/src/features/auth/sign-in/components/user-auth-form.tsx:8: import { IconFacebook, IconGithub } from '@/assets/brand-icons'
+web/src/features/auth/sign-in/index.tsx:8: CardTitle,
+web/src/features/auth/sign-in/index.tsx:20: <CardTitle className='text-lg tracking-tight'>Sign in</CardTitle>
+web/src/features/auth/sign-in/sign-in-2.tsx:2: import { Logo } from '@/assets/logo'
+web/src/features/auth/sign-in/sign-in-2.tsx:14: <Logo className='me-2' />
+web/src/features/auth/sign-up/components/sign-up-form.tsx:7: import { IconFacebook, IconGithub } from '@/assets/brand-icons'
+web/src/features/auth/sign-up/index.tsx:8: CardTitle,
+web/src/features/auth/sign-up/index.tsx:18: <CardTitle className='text-lg tracking-tight'>
+web/src/features/auth/sign-up/index.tsx:20: </CardTitle>
+web/src/features/chats/components/new-chat.tsx:18: DialogTitle,
+web/src/features/chats/components/new-chat.tsx:56: <DialogTitle>New message</DialogTitle>
+web/src/features/chats/data/convo.json:8: "title": "Senior Backend Dev",
+web/src/features/chats/data/convo.json:87: "title": "Tech Lead",
+web/src/features/chats/data/convo.json:111: "title": "QA",
+web/src/features/chats/data/convo.json:140: "title": "Jr Developer",
+web/src/features/chats/data/convo.json:169: "title": "Senior UI/UX Designer",
+web/src/features/chats/data/convo.json:193: "title": "Product Designer",
+web/src/features/chats/data/convo.json:217: "title": "CEO",
+web/src/features/chats/data/convo.json:241: "title": "QA",
+web/src/features/chats/data/convo.json:265: "title": "Full-stack Dev",
+web/src/features/chats/data/convo.json:289: "title": "Jr. Frontend Dev",
+web/src/features/chats/index.tsx:35: const [createConversationDialogOpened, setCreateConversationDialog] =
+web/src/features/chats/index.tsx:186: {selectedUser.title}
+web/src/features/chats/index.tsx:336: open={createConversationDialogOpened}
+web/src/features/dashboard/components/analytics.tsx:6: CardTitle,
+web/src/features/dashboard/components/analytics.tsx:15: <CardTitle>Traffic Overview</CardTitle>
+web/src/features/dashboard/components/analytics.tsx:25: <CardTitle className='text-sm font-medium'>Total Clicks</CardTitle>
+web/src/features/dashboard/components/analytics.tsx:47: <CardTitle className='text-sm font-medium'>
+web/src/features/dashboard/components/analytics.tsx:49: </CardTitle>
+web/src/features/dashboard/components/analytics.tsx:71: <CardTitle className='text-sm font-medium'>Bounce Rate</CardTitle>
+web/src/features/dashboard/components/analytics.tsx:92: <CardTitle className='text-sm font-medium'>Avg. Session</CardTitle>
+web/src/features/dashboard/components/analytics.tsx:116: <CardTitle>Referrers</CardTitle>
+web/src/features/dashboard/components/analytics.tsx:134: <CardTitle>Devices</CardTitle>
+web/src/features/dashboard/index.tsx:7: CardTitle,
+web/src/features/dashboard/index.tsx:47: <CardTitle className='text-sm font-medium'>
+web/src/features/dashboard/index.tsx:49: </CardTitle>
+web/src/features/dashboard/index.tsx:72: <CardTitle className='text-sm font-medium'>
+web/src/features/dashboard/index.tsx:74: </CardTitle>
+web/src/features/dashboard/index.tsx:99: <CardTitle className='text-sm font-medium'>Sales</CardTitle>
+web/src/features/dashboard/index.tsx:123: <CardTitle className='text-sm font-medium'>
+web/src/features/dashboard/index.tsx:125: </CardTitle>
+web/src/features/dashboard/index.tsx:150: <CardTitle>Overview</CardTitle>
+web/src/features/dashboard/index.tsx:158: <CardTitle>Recent Sales</CardTitle>
+web/src/features/products/analytics.tsx:7: CardTitle,
+web/src/features/products/analytics.tsx:47: <CardTitle className='text-sm font-medium'>
+web/src/features/products/analytics.tsx:49: </CardTitle>
+web/src/features/products/analytics.tsx:72: <CardTitle className='text-sm font-medium'>
+web/src/features/products/analytics.tsx:74: </CardTitle>
+web/src/features/products/analytics.tsx:99: <CardTitle className='text-sm font-medium'>Sales</CardTitle>
+web/src/features/products/analytics.tsx:123: <CardTitle className='text-sm font-medium'>
+web/src/features/products/analytics.tsx:125: </CardTitle>
+web/src/features/products/analytics.tsx:150: <CardTitle>Overview</CardTitle>
+web/src/features/products/analytics.tsx:158: <CardTitle>Recent Sales</CardTitle>
+web/src/features/products/contact.tsx:7: CardTitle,
+web/src/features/products/contact.tsx:47: <CardTitle className='text-sm font-medium'>
+web/src/features/products/contact.tsx:49: </CardTitle>
+web/src/features/products/contact.tsx:72: <CardTitle className='text-sm font-medium'>
+web/src/features/products/contact.tsx:74: </CardTitle>
+web/src/features/products/contact.tsx:99: <CardTitle className='text-sm font-medium'>Sales</CardTitle>
+web/src/features/products/contact.tsx:123: <CardTitle className='text-sm font-medium'>
+web/src/features/products/contact.tsx:125: </CardTitle>
+web/src/features/products/contact.tsx:150: <CardTitle>Overview</CardTitle>
+web/src/features/products/contact.tsx:158: <CardTitle>Recent Sales</CardTitle>
+web/src/features/products/directory.tsx:7: CardTitle,
+web/src/features/products/directory.tsx:47: <CardTitle className='text-sm font-medium'>
+web/src/features/products/directory.tsx:49: </CardTitle>
+web/src/features/products/directory.tsx:72: <CardTitle className='text-sm font-medium'>
+web/src/features/products/directory.tsx:74: </CardTitle>
+web/src/features/products/directory.tsx:99: <CardTitle className='text-sm font-medium'>Sales</CardTitle>
+web/src/features/products/directory.tsx:123: <CardTitle className='text-sm font-medium'>
+web/src/features/products/directory.tsx:125: </CardTitle>
+web/src/features/products/directory.tsx:150: <CardTitle>Overview</CardTitle>
+web/src/features/products/directory.tsx:158: <CardTitle>Recent Sales</CardTitle>
+web/src/features/products/leads.tsx:7: CardTitle,
+web/src/features/products/leads.tsx:47: <CardTitle className='text-sm font-medium'>
+web/src/features/products/leads.tsx:49: </CardTitle>
+web/src/features/products/leads.tsx:72: <CardTitle className='text-sm font-medium'>
+web/src/features/products/leads.tsx:74: </CardTitle>
+web/src/features/products/leads.tsx:99: <CardTitle className='text-sm font-medium'>Sales</CardTitle>
+web/src/features/products/leads.tsx:123: <CardTitle className='text-sm font-medium'>
+web/src/features/products/leads.tsx:125: </CardTitle>
+web/src/features/products/leads.tsx:150: <CardTitle>Overview</CardTitle>
+web/src/features/products/leads.tsx:158: <CardTitle>Recent Sales</CardTitle>
+web/src/features/products/steel-alliance.tsx:7: CardTitle,
+web/src/features/products/steel-alliance.tsx:47: <CardTitle className='text-sm font-medium'>
+web/src/features/products/steel-alliance.tsx:49: </CardTitle>
+web/src/features/products/steel-alliance.tsx:72: <CardTitle className='text-sm font-medium'>
+web/src/features/products/steel-alliance.tsx:74: </CardTitle>
+web/src/features/products/steel-alliance.tsx:99: <CardTitle className='text-sm font-medium'>Sales</CardTitle>
+web/src/features/products/steel-alliance.tsx:123: <CardTitle className='text-sm font-medium'>
+web/src/features/products/steel-alliance.tsx:125: </CardTitle>
+web/src/features/products/steel-alliance.tsx:150: <CardTitle>Overview</CardTitle>
+web/src/features/products/steel-alliance.tsx:158: <CardTitle>Recent Sales</CardTitle>
+web/src/features/products/tenders.tsx:7: CardTitle,
+web/src/features/products/tenders.tsx:47: <CardTitle className='text-sm font-medium'>
+web/src/features/products/tenders.tsx:49: </CardTitle>
+web/src/features/products/tenders.tsx:72: <CardTitle className='text-sm font-medium'>
+web/src/features/products/tenders.tsx:74: </CardTitle>
+web/src/features/products/tenders.tsx:99: <CardTitle className='text-sm font-medium'>Sales</CardTitle>
+web/src/features/products/tenders.tsx:123: <CardTitle className='text-sm font-medium'>
+web/src/features/products/tenders.tsx:125: </CardTitle>
+web/src/features/products/tenders.tsx:150: <CardTitle>Overview</CardTitle>
+web/src/features/products/tenders.tsx:158: <CardTitle>Recent Sales</CardTitle>
+web/src/features/settings/account/index.tsx:7: title='Account'
+web/src/features/settings/appearance/index.tsx:7: title='Appearance'
+web/src/features/settings/components/content-section.tsx:4: title: string
+web/src/features/settings/components/content-section.tsx:9: export function ContentSection({ title, desc, children }: ContentSectionProps) {
+web/src/features/settings/components/content-section.tsx:13: <h3 className='text-lg font-medium'>{title}</h3>
+web/src/features/settings/components/sidebar-nav.tsx:17: title: string
+web/src/features/settings/components/sidebar-nav.tsx:44: <span className='text-md'>{item.title}</span>
+web/src/features/settings/components/sidebar-nav.tsx:77: {item.title}
+web/src/features/settings/display/index.tsx:7: title='Display'
+web/src/features/settings/index.tsx:9: title: 'Profile',
+web/src/features/settings/index.tsx:14: title: 'Account',
+web/src/features/settings/index.tsx:19: title: 'Appearance',
+web/src/features/settings/index.tsx:24: title: 'Notifications',
+web/src/features/settings/index.tsx:29: title: 'Display',
+web/src/features/settings/notifications/index.tsx:7: title='Notifications'
+web/src/features/settings/profile/index.tsx:7: title='Profile'
+web/src/features/tasks/components/data-table-bulk-actions.tsx:84: title='Update status'
+web/src/features/tasks/components/data-table-bulk-actions.tsx:120: title='Update priority'
+web/src/features/tasks/components/data-table-bulk-actions.tsx:155: title='Export tasks'
+web/src/features/tasks/components/data-table-bulk-actions.tsx:174: title='Delete selected tasks'
+web/src/features/tasks/components/tasks-columns.tsx:37: <DataTableColumnHeader column={column} title='Task' />
+web/src/features/tasks/components/tasks-columns.tsx:44: accessorKey: 'title',
+web/src/features/tasks/components/tasks-columns.tsx:46: <DataTableColumnHeader column={column} title='Title' />
+web/src/features/tasks/components/tasks-columns.tsx:58: <span className='truncate font-medium'>{row.getValue('title')}</span>
+web/src/features/tasks/components/tasks-columns.tsx:66: <DataTableColumnHeader column={column} title='Status' />
+web/src/features/tasks/components/tasks-columns.tsx:94: <DataTableColumnHeader column={column} title='Priority' />
+web/src/features/tasks/components/tasks-dialogs.tsx:58: title={`Delete this task: ${currentRow.id} ?`}
+web/src/features/tasks/components/tasks-import-dialog.test.tsx:13: it('renders the dialog with the correct title, description, file input and buttons', async () => {
+web/src/features/tasks/components/tasks-import-dialog.test.tsx:19: const title = getByRole('heading', {
+web/src/features/tasks/components/tasks-import-dialog.test.tsx:31: await expect.element(title).toBeInTheDocument()
+web/src/features/tasks/components/tasks-import-dialog.tsx:13: DialogTitle,
+web/src/features/tasks/components/tasks-import-dialog.tsx:77: <DialogTitle>Import Tasks</DialogTitle>
+web/src/features/tasks/components/tasks-multi-delete-dialog.test.tsx:16: it('renders the dialog with the correct title, description, input and buttons', async () => {
+web/src/features/tasks/components/tasks-multi-delete-dialog.test.tsx:23: const title = getByRole('heading', {
+web/src/features/tasks/components/tasks-multi-delete-dialog.test.tsx:36: await expect.element(title).toBeInTheDocument()
+web/src/features/tasks/components/tasks-multi-delete-dialog.tsx:8: import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
+web/src/features/tasks/components/tasks-multi-delete-dialog.tsx:57: title={
+web/src/features/tasks/components/tasks-multi-delete-dialog.tsx:92: <AlertTitle>Warning!</AlertTitle>
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:13: title: 'Existing task',
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:22: it('renders create title and description', async () => {
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:27: const title = getByRole('heading', {
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:33: await expect.element(title).toBeInTheDocument()
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:37: it('renders edit title, description, and prefilled title', async () => {
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:42: const title = getByRole('heading', {
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:48: const titleInput = getByRole('textbox', { name: /Title/i })
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:53: await expect.element(title).toBeInTheDocument()
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:55: await expect.element(titleInput).toHaveValue(MOCK_TASK.title)
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:71: await expect.element(getByText(/Title is required.$/i)).toBeInTheDocument()
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:89: const titleInput = getByRole('textbox', { name: /Title/i })
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:90: await userEvent.fill(titleInput, 'New task title')
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:107: title: 'New task title',
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:147: const titleInput = getByRole('textbox', { name: /Title/i })
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:148: await userEvent.fill(titleInput, 'Draft title')
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:149: await expect.element(titleInput).toHaveValue('Draft title')
+web/src/features/tasks/components/tasks-mutate-drawer.test.tsx:174: await expect.element(titleInput).toHaveValue('')
+web/src/features/tasks/components/tasks-mutate-drawer.tsx:23: SheetTitle,
+web/src/features/tasks/components/tasks-mutate-drawer.tsx:35: title: z.string().min(1, 'Title is required.'),
+web/src/features/tasks/components/tasks-mutate-drawer.tsx:52: title: '',
+web/src/features/tasks/components/tasks-mutate-drawer.tsx:76: <SheetTitle>{isUpdate ? 'Update' : 'Create'} Task</SheetTitle>
+web/src/features/tasks/components/tasks-mutate-drawer.tsx:92: name='title'
+web/src/features/tasks/components/tasks-mutate-drawer.tsx:95: <FormLabel>Title</FormLabel>
+web/src/features/tasks/components/tasks-mutate-drawer.tsx:97: <Input {...field} placeholder='Enter a title' />
+web/src/features/tasks/components/tasks-table.tsx:86: const title = String(row.getValue('title')).toLowerCase()
+web/src/features/tasks/components/tasks-table.tsx:89: return id.includes(searchValue) || title.includes(searchValue)
+web/src/features/tasks/components/tasks-table.tsx:116: searchPlaceholder='Filter by title or ID...'
+web/src/features/tasks/components/tasks-table.tsx:120: title: 'Status',
+web/src/features/tasks/components/tasks-table.tsx:125: title: 'Priority',
+web/src/features/tasks/data/schema.ts:7: title: z.string(),
+web/src/features/tasks/data/tasks.ts:19: title: faker.lorem.sentence({ min: 5, max: 15 }),
+web/src/features/users/components/data-table-bulk-actions.tsx:63: title='Invite selected users'
+web/src/features/users/components/data-table-bulk-actions.tsx:82: title='Activate selected users'
+web/src/features/users/components/data-table-bulk-actions.tsx:101: title='Deactivate selected users'
+web/src/features/users/components/data-table-bulk-actions.tsx:120: title='Delete selected users'
+web/src/features/users/components/users-action-dialog.test.tsx:41: it('renders title and description', async () => {
+web/src/features/users/components/users-action-dialog.test.tsx:46: const title = getByRole('heading', {
+web/src/features/users/components/users-action-dialog.test.tsx:54: await expect.element(title).toBeInTheDocument()
+web/src/features/users/components/users-action-dialog.test.tsx:188: it('renders title and description', async () => {
+web/src/features/users/components/users-action-dialog.test.tsx:193: const title = getByRole('heading', {
+web/src/features/users/components/users-action-dialog.test.tsx:201: await expect.element(title).toBeInTheDocument()
+web/src/features/users/components/users-action-dialog.tsx:14: DialogTitle,
+web/src/features/users/components/users-action-dialog.tsx:148: <DialogTitle>{isEdit ? 'Edit User' : 'Add New User'}</DialogTitle>
+web/src/features/users/components/users-columns.tsx:42: <DataTableColumnHeader column={column} title='Username' />
+web/src/features/users/components/users-columns.tsx:58: <DataTableColumnHeader column={column} title='Name' />
+web/src/features/users/components/users-columns.tsx:70: <DataTableColumnHeader column={column} title='Email' />
+web/src/features/users/components/users-columns.tsx:79: <DataTableColumnHeader column={column} title='Phone Number' />
+web/src/features/users/components/users-columns.tsx:87: <DataTableColumnHeader column={column} title='Status' />
+web/src/features/users/components/users-columns.tsx:109: <DataTableColumnHeader column={column} title='Role' />
+web/src/features/users/components/users-delete-dialog.test.tsx:27: it('renders the dialog with the correct title, description, input and buttons', async () => {
+web/src/features/users/components/users-delete-dialog.test.tsx:32: const title = getByRole('heading', {
+web/src/features/users/components/users-delete-dialog.test.tsx:43: await expect.element(title).toBeInTheDocument()
+web/src/features/users/components/users-delete-dialog.tsx:6: import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
+web/src/features/users/components/users-delete-dialog.tsx:38: title={
+web/src/features/users/components/users-delete-dialog.tsx:78: <AlertTitle>Warning!</AlertTitle>
+web/src/features/users/components/users-invite-dialog.test.tsx:13: it('renders the dialog title and description', async () => {
+web/src/features/users/components/users-invite-dialog.test.tsx:18: const title = getByRole('heading', {
+web/src/features/users/components/users-invite-dialog.test.tsx:24: await expect.element(title).toBeInTheDocument()
+web/src/features/users/components/users-invite-dialog.tsx:14: DialogTitle,
+web/src/features/users/components/users-invite-dialog.tsx:70: <DialogTitle className='flex items-center gap-2'>
+web/src/features/users/components/users-invite-dialog.tsx:72: </DialogTitle>
+web/src/features/users/components/users-multi-delete-dialog.test.tsx:16: it('renders the dialog with the correct title, description, input and buttons', async () => {
+web/src/features/users/components/users-multi-delete-dialog.test.tsx:23: const title = getByRole('heading', {
+web/src/features/users/components/users-multi-delete-dialog.test.tsx:35: await expect.element(title).toBeInTheDocument()
+web/src/features/users/components/users-multi-delete-dialog.tsx:8: import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
+web/src/features/users/components/users-multi-delete-dialog.tsx:57: title={
+web/src/features/users/components/users-multi-delete-dialog.tsx:92: <AlertTitle>Warning!</AlertTitle>
+web/src/features/users/components/users-table.tsx:109: title: 'Status',
+web/src/features/users/components/users-table.tsx:119: title: 'Role',
+web/src/hooks/use-table-url-state.test.ts:245: columnFilters: [{ columnId: 'title', searchKey: 'q', type: 'string' }],
+web/src/hooks/use-table-url-state.test.ts:250: { id: 'title', value: '  find me  ' },
+web/src/lib/handle-server-error.test.ts:30: it('prefers the API title when the error is an Axios error with response data', () => {
+web/src/lib/handle-server-error.test.ts:34: data: { title: 'Validation failed' },
+web/src/lib/handle-server-error.test.ts:42: it('falls back to the generic message when Axios response has no data.title', () => {
+web/src/lib/handle-server-error.test.ts:54: it('falls back to the generic message when Axios data.title is an empty string', () => {
+web/src/lib/handle-server-error.test.ts:58: data: { title: '' },
+web/src/lib/handle-server-error.ts:22: const title = error.response?.data?.title
+web/src/lib/handle-server-error.ts:23: if (typeof title === 'string' && title.length > 0) {
+web/src/lib/handle-server-error.ts:24: errMsg = title
+web/src/lib/show-submitted-data.tsx:5: title: string = 'You submitted the following values:'
+web/src/lib/show-submitted-data.tsx:7: toast.message(title, {
+web/index.html:7: <link rel="icon" href="/images/kasdoor/brand/favicon.ico" sizes="any" />
+web/index.html:9: <title>Kumo</title>
+web/index.html:10: <meta name="title" content="Kumo" />
+web/index.html:11: <meta name="description" content="Kumo platform" />

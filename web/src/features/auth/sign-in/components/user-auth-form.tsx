@@ -32,11 +32,18 @@ const formSchema = z.object({
 
 interface UserAuthFormProps extends React.HTMLAttributes<HTMLFormElement> {
   redirectTo?: string
+  /**
+   * Callback invoked after a successful (mock) sign-in.
+   * When provided, no navigation happens (e.g. login dialog closes in place).
+   * When omitted, the form navigates to `redirectTo` (existing behavior).
+   */
+  onSuccess?: () => void
 }
 
 export function UserAuthForm({
   className,
   redirectTo,
+  onSuccess,
   ...props
 }: UserAuthFormProps) {
   const [isLoading, setIsLoading] = useState(false)
@@ -62,6 +69,7 @@ export function UserAuthForm({
         // Mock successful authentication with expiry computed at success time
         const mockUser = {
           accountNo: 'ACC001',
+          name: '钢铁侠',
           email: data.email,
           role: ['user'],
           exp: Date.now() + 24 * 60 * 60 * 1000, // 24 hours from now
@@ -71,7 +79,13 @@ export function UserAuthForm({
         auth.setUser(mockUser)
         auth.setAccessToken('mock-access-token')
 
-        // Redirect to the stored location or default to dashboard
+        // Dialog mode: notify parent, no navigation
+        if (onSuccess) {
+          onSuccess()
+          return `欢迎回来，${mockUser.name}！`
+        }
+
+        // Page mode: redirect to the stored location or default to dashboard
         const targetPath = redirectTo || '/'
         navigate({ to: targetPath, replace: true })
 

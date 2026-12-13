@@ -31,7 +31,7 @@ export function AppSidebar() {
       </SidebarContent>
       <SidebarFooter>
         <SidebarSponsors />
-        <NavUser user={sidebarData.user} />
+        <NavUser />
       </SidebarFooter>
       <SidebarRail />
     </Sidebar>

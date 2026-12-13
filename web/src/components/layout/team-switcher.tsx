@@ -1,5 +1,7 @@
-import * as React from 'react'
+import { type ElementType } from 'react'
 import { ChevronsUpDown, Plus } from 'lucide-react'
+import { KumoIcon, KumoLogo } from '@/components/brand/kumo-brand'
+import { cn } from '@/lib/utils'
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -19,14 +21,14 @@ import {
 type TeamSwitcherProps = {
   teams: {
     name: string
-    logo: React.ElementType
+    logo: ElementType
     plan: string
   }[]
 }
 
 export function TeamSwitcher({ teams }: TeamSwitcherProps) {
-  const { isMobile } = useSidebar()
-  const [activeTeam, setActiveTeam] = React.useState(teams[0])
+  const { isMobile, state } = useSidebar()
+  const collapsed = state === 'collapsed'
 
   return (
     <SidebarMenu>
@@ -37,20 +39,22 @@ export function TeamSwitcher({ teams }: TeamSwitcherProps) {
               size='lg'
               className='data-[state=open]:bg-sidebar-accent data-[state=open]:text-sidebar-accent-foreground'
             >
-              <div className='flex aspect-square size-8 items-center justify-center rounded-lg bg-sidebar-primary text-sidebar-primary-foreground'>
-                <img
-                  src='/images/kasdoor/brand/kumo_logo.svg'
-                  alt='Kumo'
-                  className='size-6 object-contain'
-                />
-              </div>
-              <div className='grid flex-1 text-start text-sm leading-tight'>
-                <span className='truncate font-semibold'>
-                  {activeTeam.name}
-                </span>
-                <span className='truncate text-xs'>{activeTeam.plan}</span>
-              </div>
-              <ChevronsUpDown className='ms-auto' />
+              {collapsed ? (
+                <KumoIcon className='size-8 shrink-0 object-contain' />
+              ) : (
+                <KumoLogo className='h-8 w-auto shrink-0' />
+              )}
+              {!collapsed && (
+                <div className='grid flex-1 text-start text-sm leading-tight'>
+                  <span className='truncate font-semibold'>
+                    {teams[0].name}
+                  </span>
+                  <span className='truncate text-xs'>{teams[0].plan}</span>
+                </div>
+              )}
+              <ChevronsUpDown
+                className={cn('ms-auto', collapsed && 'hidden')}
+              />
             </SidebarMenuButton>
           </DropdownMenuTrigger>
           <DropdownMenuContent
@@ -65,7 +69,6 @@ export function TeamSwitcher({ teams }: TeamSwitcherProps) {
             {teams.map((team, index) => (
               <DropdownMenuItem
                 key={team.name}
-                onClick={() => setActiveTeam(team)}
                 className='gap-2 p-2'
               >
                 <div className='flex size-6 items-center justify-center rounded-sm border'>

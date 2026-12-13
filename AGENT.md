@@ -65,9 +65,40 @@ Vite 8、React 19、TypeScript、Tailwind 4、shadcn/ui（Radix，组件在 `web
 
 - `/{lang}` 已接上。公开页预渲染 / TanStack Start、hreflang、给搜索引擎的真实 HTML 还没有。纯前端阶段，不执行 JS 的抓取器停在 `/` 时看不到语言跳转。
 - 英文站内容页还没有。`en.json` 除导航标题外仍是中文。
-- 注册、忘记密码、OTP 主要是界面，没有真实提交。
+- 注册、忘记密码、OTP 仍是旧界面，没有按下面的 Casdoor 方案改完。登录弹窗仍是本地 mock。
 - 路由守卫还没做：未登录仍可打开设置等页面，只是退出时会从会员页回首页。
 - 演示页（tasks、apps、chats、users）和侧栏里的 Auth / Errors 入口还在。
+
+## Casdoor 身份（方案已定，代码未改）
+
+身份中心是私有部署的官方 Casdoor，不改它的源码。测试实例：`https://auth.kumose.cc`，组织 `kmember`，应用 `kmemberapp`。组织名和应用名是下游部署配置，不写死在页面里，也不由用户填写。
+
+Go 服务以后一次返回登录和注册两块配置（来自 `GET /api/get-application?id=admin/{应用名}`，再裁剪）。测试阶段不调 Go，前端用同一份数据结构 mock。当前 mock 按 `kmemberapp` 的真实配置填。页面不请求 `get-application`。
+
+发验证码和提交注册由浏览器直接调 Casdoor，不再经 Go 转发。Client Secret 不进配置、不进页面。Casdoor 须允许本站跨域访问这些接口。
+
+配置形状：
+
+- 共用：`endpoint`、`organization`、`application`。
+- `signup`：`enableSignUp`、`disableSelfSignup`、`passwordRule`（现在是 `AtLeast6`）、`signupItems`（`name`、`visible`、`required`、`rule`）。只保留用户要填的项：Username、Display name、Password、Confirm password、Email、Phone、Agreement。不要放 ID、Logo、Signup button、Providers。
+- `signin`：应用和组织各自的 `disableSignin`、`signinMethods`（`name`、`rule`）、忘记密码是否显示。登录页还没做，但 mock 里要带上，避免以后再拆配置。
+
+`kmemberapp` 现在的注册项：用户名、显示名、密码、确认密码、邮箱、协议都显示且必填；手机不显示。邮箱 `rule` 为 `Normal`。
+
+注册页只读 `signup`：
+
+- `enableSignUp` 为假，或 `disableSelfSignup` 为真：只提示不开放注册，不画表单。
+- 其余按 `visible` 画字段。邮箱或手机的 `rule` 不是 `No verification` 时，必须先发验证码。`Normal` 就是要验证码，不是「只校验格式」。
+- 验证码固定 6 位数字。有效期默认 10 分钟（Casdoor 的 `verificationCodeTimeout`，不在应用配置里）。本站只限制位数，不核对对错。
+- 发码：`POST {endpoint}/api/send-verification-code`，表单字段 `applicationId=admin/{应用名}`、`type=email|phone`、`dest`、`method=signup`。手机另带 `countryCode`。接口不把验证码返回给调用方。
+- 提交：`POST {endpoint}/api/signup`，带 `organization`、`application`、表单字段和 `emailCode` 或 `phoneCode`。成功失败只展示 Casdoor 的返回。
+- 官方 Go SDK 的 `AddUser`、`SendEmail`、`SendSms` 不能用来做公开注册。`AddUser` 是管理员建号；后两个不生成注册要核的验证码。
+
+登录页以后只读 `signin`。应用或组织的 `disableSignin` 任一为真，只提示不允许登录。用哪种方式看 `signinMethods`，不看旧字段 `enablePassword`、`enableCodeSignin`。`rule` 为 `Hide password` 或 `Hide-Password` 表示该方式关闭；`All` 表示可用。`kmemberapp` 现在密码和验证码都是 `All`，WebAuthn 和 Face ID 的 `rule` 为 `None`，自定义登录页不提供。验证码登录发码时 `method=login`。忘记密码看登录项 `Forgot password?` 的 `visible`，关掉后 Casdoor 会拒绝重置发码。
+
+`signinItems` 里的 Logo、语言、返回按钮是官方登录页装饰，不放进本站这份配置。社交登录这次不做。
+
+该应用尚未配置真实邮件服务商。页面按验证码流程做；发信失败是环境问题。
 
 ## 改代码时
 

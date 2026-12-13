@@ -9,687 +9,753 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
-import { Route as AuthenticatedIndexRouteImport } from './routes/_authenticated/index'
-import { Route as AuthenticatedTendersRouteImport } from './routes/_authenticated/tenders'
-import { Route as AuthenticatedSteelAllianceRouteImport } from './routes/_authenticated/steel-alliance'
-import { Route as AuthenticatedLeadsRouteImport } from './routes/_authenticated/leads'
-import { Route as AuthenticatedDirectoryRouteImport } from './routes/_authenticated/directory'
-import { Route as AuthenticatedContactRouteImport } from './routes/_authenticated/contact'
-import { Route as AuthenticatedAnalyticsRouteImport } from './routes/_authenticated/analytics'
-import { Route as errors503RouteImport } from './routes/(errors)/503'
-import { Route as errors500RouteImport } from './routes/(errors)/500'
-import { Route as errors404RouteImport } from './routes/(errors)/404'
-import { Route as errors403RouteImport } from './routes/(errors)/403'
-import { Route as errors401RouteImport } from './routes/(errors)/401'
-import { Route as authSignUpRouteImport } from './routes/(auth)/sign-up'
-import { Route as authSignIn2RouteImport } from './routes/(auth)/sign-in-2'
-import { Route as authSignInRouteImport } from './routes/(auth)/sign-in'
-import { Route as authOtpRouteImport } from './routes/(auth)/otp'
-import { Route as authForgotPasswordRouteImport } from './routes/(auth)/forgot-password'
-import { Route as AuthenticatedSettingsRouteRouteImport } from './routes/_authenticated/settings/route'
-import { Route as AuthenticatedUsersIndexRouteImport } from './routes/_authenticated/users/index'
-import { Route as AuthenticatedTasksIndexRouteImport } from './routes/_authenticated/tasks/index'
-import { Route as AuthenticatedSettingsIndexRouteImport } from './routes/_authenticated/settings/index'
-import { Route as AuthenticatedHelpCenterIndexRouteImport } from './routes/_authenticated/help-center/index'
-import { Route as AuthenticatedChatsIndexRouteImport } from './routes/_authenticated/chats/index'
-import { Route as AuthenticatedAppsIndexRouteImport } from './routes/_authenticated/apps/index'
-import { Route as AuthenticatedSettingsNotificationsRouteImport } from './routes/_authenticated/settings/notifications'
-import { Route as AuthenticatedSettingsDisplayRouteImport } from './routes/_authenticated/settings/display'
-import { Route as AuthenticatedSettingsAppearanceRouteImport } from './routes/_authenticated/settings/appearance'
-import { Route as AuthenticatedSettingsAccountRouteImport } from './routes/_authenticated/settings/account'
-import { Route as AuthenticatedErrorsErrorRouteImport } from './routes/_authenticated/errors/$error'
+import { Route as LangRouteRouteImport } from './routes/$lang/route'
+import { Route as IndexRouteImport } from './routes/index'
+import { Route as LangAuthenticatedRouteRouteImport } from './routes/$lang/_authenticated/route'
+import { Route as LangAuthenticatedIndexRouteImport } from './routes/$lang/_authenticated/index'
+import { Route as LangAuthenticatedTendersRouteImport } from './routes/$lang/_authenticated/tenders'
+import { Route as LangAuthenticatedSteelAllianceRouteImport } from './routes/$lang/_authenticated/steel-alliance'
+import { Route as LangAuthenticatedLeadsRouteImport } from './routes/$lang/_authenticated/leads'
+import { Route as LangAuthenticatedDirectoryRouteImport } from './routes/$lang/_authenticated/directory'
+import { Route as LangAuthenticatedContactRouteImport } from './routes/$lang/_authenticated/contact'
+import { Route as LangAuthenticatedAnalyticsRouteImport } from './routes/$lang/_authenticated/analytics'
+import { Route as Langerrors503RouteImport } from './routes/$lang/(errors)/503'
+import { Route as Langerrors500RouteImport } from './routes/$lang/(errors)/500'
+import { Route as Langerrors404RouteImport } from './routes/$lang/(errors)/404'
+import { Route as Langerrors403RouteImport } from './routes/$lang/(errors)/403'
+import { Route as Langerrors401RouteImport } from './routes/$lang/(errors)/401'
+import { Route as LangauthSignUpRouteImport } from './routes/$lang/(auth)/sign-up'
+import { Route as LangauthSignIn2RouteImport } from './routes/$lang/(auth)/sign-in-2'
+import { Route as LangauthSignInRouteImport } from './routes/$lang/(auth)/sign-in'
+import { Route as LangauthOtpRouteImport } from './routes/$lang/(auth)/otp'
+import { Route as LangauthForgotPasswordRouteImport } from './routes/$lang/(auth)/forgot-password'
+import { Route as LangAuthenticatedSettingsRouteRouteImport } from './routes/$lang/_authenticated/settings/route'
+import { Route as LangAuthenticatedUsersIndexRouteImport } from './routes/$lang/_authenticated/users/index'
+import { Route as LangAuthenticatedTasksIndexRouteImport } from './routes/$lang/_authenticated/tasks/index'
+import { Route as LangAuthenticatedSettingsIndexRouteImport } from './routes/$lang/_authenticated/settings/index'
+import { Route as LangAuthenticatedHelpCenterIndexRouteImport } from './routes/$lang/_authenticated/help-center/index'
+import { Route as LangAuthenticatedChatsIndexRouteImport } from './routes/$lang/_authenticated/chats/index'
+import { Route as LangAuthenticatedAppsIndexRouteImport } from './routes/$lang/_authenticated/apps/index'
+import { Route as LangAuthenticatedSettingsNotificationsRouteImport } from './routes/$lang/_authenticated/settings/notifications'
+import { Route as LangAuthenticatedSettingsDisplayRouteImport } from './routes/$lang/_authenticated/settings/display'
+import { Route as LangAuthenticatedSettingsAppearanceRouteImport } from './routes/$lang/_authenticated/settings/appearance'
+import { Route as LangAuthenticatedSettingsAccountRouteImport } from './routes/$lang/_authenticated/settings/account'
+import { Route as LangAuthenticatedErrorsErrorRouteImport } from './routes/$lang/_authenticated/errors/$error'
 
-const AuthenticatedRouteRoute = AuthenticatedRouteRouteImport.update({
-  id: '/_authenticated',
+const LangRouteRoute = LangRouteRouteImport.update({
+  id: '/$lang',
+  path: '/$lang',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AuthenticatedIndexRoute = AuthenticatedIndexRouteImport.update({
+const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => AuthenticatedRouteRoute,
+  getParentRoute: () => rootRouteImport,
 } as any)
-const AuthenticatedTendersRoute = AuthenticatedTendersRouteImport.update({
-  id: '/tenders',
-  path: '/tenders',
-  getParentRoute: () => AuthenticatedRouteRoute,
+const LangAuthenticatedRouteRoute = LangAuthenticatedRouteRouteImport.update({
+  id: '/_authenticated',
+  getParentRoute: () => LangRouteRoute,
 } as any)
-const AuthenticatedSteelAllianceRoute =
-  AuthenticatedSteelAllianceRouteImport.update({
+const LangAuthenticatedIndexRoute = LangAuthenticatedIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => LangAuthenticatedRouteRoute,
+} as any)
+const LangAuthenticatedTendersRoute =
+  LangAuthenticatedTendersRouteImport.update({
+    id: '/tenders',
+    path: '/tenders',
+    getParentRoute: () => LangAuthenticatedRouteRoute,
+  } as any)
+const LangAuthenticatedSteelAllianceRoute =
+  LangAuthenticatedSteelAllianceRouteImport.update({
     id: '/steel-alliance',
     path: '/steel-alliance',
-    getParentRoute: () => AuthenticatedRouteRoute,
+    getParentRoute: () => LangAuthenticatedRouteRoute,
   } as any)
-const AuthenticatedLeadsRoute = AuthenticatedLeadsRouteImport.update({
+const LangAuthenticatedLeadsRoute = LangAuthenticatedLeadsRouteImport.update({
   id: '/leads',
   path: '/leads',
-  getParentRoute: () => AuthenticatedRouteRoute,
+  getParentRoute: () => LangAuthenticatedRouteRoute,
 } as any)
-const AuthenticatedDirectoryRoute = AuthenticatedDirectoryRouteImport.update({
-  id: '/directory',
-  path: '/directory',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedContactRoute = AuthenticatedContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedAnalyticsRoute = AuthenticatedAnalyticsRouteImport.update({
-  id: '/analytics',
-  path: '/analytics',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const errors503Route = errors503RouteImport.update({
+const LangAuthenticatedDirectoryRoute =
+  LangAuthenticatedDirectoryRouteImport.update({
+    id: '/directory',
+    path: '/directory',
+    getParentRoute: () => LangAuthenticatedRouteRoute,
+  } as any)
+const LangAuthenticatedContactRoute =
+  LangAuthenticatedContactRouteImport.update({
+    id: '/contact',
+    path: '/contact',
+    getParentRoute: () => LangAuthenticatedRouteRoute,
+  } as any)
+const LangAuthenticatedAnalyticsRoute =
+  LangAuthenticatedAnalyticsRouteImport.update({
+    id: '/analytics',
+    path: '/analytics',
+    getParentRoute: () => LangAuthenticatedRouteRoute,
+  } as any)
+const Langerrors503Route = Langerrors503RouteImport.update({
   id: '/(errors)/503',
   path: '/503',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => LangRouteRoute,
 } as any)
-const errors500Route = errors500RouteImport.update({
+const Langerrors500Route = Langerrors500RouteImport.update({
   id: '/(errors)/500',
   path: '/500',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => LangRouteRoute,
 } as any)
-const errors404Route = errors404RouteImport.update({
+const Langerrors404Route = Langerrors404RouteImport.update({
   id: '/(errors)/404',
   path: '/404',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => LangRouteRoute,
 } as any)
-const errors403Route = errors403RouteImport.update({
+const Langerrors403Route = Langerrors403RouteImport.update({
   id: '/(errors)/403',
   path: '/403',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => LangRouteRoute,
 } as any)
-const errors401Route = errors401RouteImport.update({
+const Langerrors401Route = Langerrors401RouteImport.update({
   id: '/(errors)/401',
   path: '/401',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => LangRouteRoute,
 } as any)
-const authSignUpRoute = authSignUpRouteImport.update({
+const LangauthSignUpRoute = LangauthSignUpRouteImport.update({
   id: '/(auth)/sign-up',
   path: '/sign-up',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => LangRouteRoute,
 } as any)
-const authSignIn2Route = authSignIn2RouteImport.update({
+const LangauthSignIn2Route = LangauthSignIn2RouteImport.update({
   id: '/(auth)/sign-in-2',
   path: '/sign-in-2',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => LangRouteRoute,
 } as any)
-const authSignInRoute = authSignInRouteImport.update({
+const LangauthSignInRoute = LangauthSignInRouteImport.update({
   id: '/(auth)/sign-in',
   path: '/sign-in',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => LangRouteRoute,
 } as any)
-const authOtpRoute = authOtpRouteImport.update({
+const LangauthOtpRoute = LangauthOtpRouteImport.update({
   id: '/(auth)/otp',
   path: '/otp',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => LangRouteRoute,
 } as any)
-const authForgotPasswordRoute = authForgotPasswordRouteImport.update({
+const LangauthForgotPasswordRoute = LangauthForgotPasswordRouteImport.update({
   id: '/(auth)/forgot-password',
   path: '/forgot-password',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => LangRouteRoute,
 } as any)
-const AuthenticatedSettingsRouteRoute =
-  AuthenticatedSettingsRouteRouteImport.update({
+const LangAuthenticatedSettingsRouteRoute =
+  LangAuthenticatedSettingsRouteRouteImport.update({
     id: '/settings',
     path: '/settings',
-    getParentRoute: () => AuthenticatedRouteRoute,
+    getParentRoute: () => LangAuthenticatedRouteRoute,
   } as any)
-const AuthenticatedUsersIndexRoute = AuthenticatedUsersIndexRouteImport.update({
-  id: '/users/',
-  path: '/users/',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedTasksIndexRoute = AuthenticatedTasksIndexRouteImport.update({
-  id: '/tasks/',
-  path: '/tasks/',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedSettingsIndexRoute =
-  AuthenticatedSettingsIndexRouteImport.update({
+const LangAuthenticatedUsersIndexRoute =
+  LangAuthenticatedUsersIndexRouteImport.update({
+    id: '/users/',
+    path: '/users/',
+    getParentRoute: () => LangAuthenticatedRouteRoute,
+  } as any)
+const LangAuthenticatedTasksIndexRoute =
+  LangAuthenticatedTasksIndexRouteImport.update({
+    id: '/tasks/',
+    path: '/tasks/',
+    getParentRoute: () => LangAuthenticatedRouteRoute,
+  } as any)
+const LangAuthenticatedSettingsIndexRoute =
+  LangAuthenticatedSettingsIndexRouteImport.update({
     id: '/',
     path: '/',
-    getParentRoute: () => AuthenticatedSettingsRouteRoute,
+    getParentRoute: () => LangAuthenticatedSettingsRouteRoute,
   } as any)
-const AuthenticatedHelpCenterIndexRoute =
-  AuthenticatedHelpCenterIndexRouteImport.update({
+const LangAuthenticatedHelpCenterIndexRoute =
+  LangAuthenticatedHelpCenterIndexRouteImport.update({
     id: '/help-center/',
     path: '/help-center/',
-    getParentRoute: () => AuthenticatedRouteRoute,
+    getParentRoute: () => LangAuthenticatedRouteRoute,
   } as any)
-const AuthenticatedChatsIndexRoute = AuthenticatedChatsIndexRouteImport.update({
-  id: '/chats/',
-  path: '/chats/',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedAppsIndexRoute = AuthenticatedAppsIndexRouteImport.update({
-  id: '/apps/',
-  path: '/apps/',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedSettingsNotificationsRoute =
-  AuthenticatedSettingsNotificationsRouteImport.update({
+const LangAuthenticatedChatsIndexRoute =
+  LangAuthenticatedChatsIndexRouteImport.update({
+    id: '/chats/',
+    path: '/chats/',
+    getParentRoute: () => LangAuthenticatedRouteRoute,
+  } as any)
+const LangAuthenticatedAppsIndexRoute =
+  LangAuthenticatedAppsIndexRouteImport.update({
+    id: '/apps/',
+    path: '/apps/',
+    getParentRoute: () => LangAuthenticatedRouteRoute,
+  } as any)
+const LangAuthenticatedSettingsNotificationsRoute =
+  LangAuthenticatedSettingsNotificationsRouteImport.update({
     id: '/notifications',
     path: '/notifications',
-    getParentRoute: () => AuthenticatedSettingsRouteRoute,
+    getParentRoute: () => LangAuthenticatedSettingsRouteRoute,
   } as any)
-const AuthenticatedSettingsDisplayRoute =
-  AuthenticatedSettingsDisplayRouteImport.update({
+const LangAuthenticatedSettingsDisplayRoute =
+  LangAuthenticatedSettingsDisplayRouteImport.update({
     id: '/display',
     path: '/display',
-    getParentRoute: () => AuthenticatedSettingsRouteRoute,
+    getParentRoute: () => LangAuthenticatedSettingsRouteRoute,
   } as any)
-const AuthenticatedSettingsAppearanceRoute =
-  AuthenticatedSettingsAppearanceRouteImport.update({
+const LangAuthenticatedSettingsAppearanceRoute =
+  LangAuthenticatedSettingsAppearanceRouteImport.update({
     id: '/appearance',
     path: '/appearance',
-    getParentRoute: () => AuthenticatedSettingsRouteRoute,
+    getParentRoute: () => LangAuthenticatedSettingsRouteRoute,
   } as any)
-const AuthenticatedSettingsAccountRoute =
-  AuthenticatedSettingsAccountRouteImport.update({
+const LangAuthenticatedSettingsAccountRoute =
+  LangAuthenticatedSettingsAccountRouteImport.update({
     id: '/account',
     path: '/account',
-    getParentRoute: () => AuthenticatedSettingsRouteRoute,
+    getParentRoute: () => LangAuthenticatedSettingsRouteRoute,
   } as any)
-const AuthenticatedErrorsErrorRoute =
-  AuthenticatedErrorsErrorRouteImport.update({
+const LangAuthenticatedErrorsErrorRoute =
+  LangAuthenticatedErrorsErrorRouteImport.update({
     id: '/errors/$error',
     path: '/errors/$error',
-    getParentRoute: () => AuthenticatedRouteRoute,
+    getParentRoute: () => LangAuthenticatedRouteRoute,
   } as any)
 
 export interface FileRoutesByFullPath {
-  '/': typeof AuthenticatedIndexRoute
-  '/settings': typeof AuthenticatedSettingsRouteRouteWithChildren
-  '/forgot-password': typeof authForgotPasswordRoute
-  '/otp': typeof authOtpRoute
-  '/sign-in': typeof authSignInRoute
-  '/sign-in-2': typeof authSignIn2Route
-  '/sign-up': typeof authSignUpRoute
-  '/401': typeof errors401Route
-  '/403': typeof errors403Route
-  '/404': typeof errors404Route
-  '/500': typeof errors500Route
-  '/503': typeof errors503Route
-  '/analytics': typeof AuthenticatedAnalyticsRoute
-  '/contact': typeof AuthenticatedContactRoute
-  '/directory': typeof AuthenticatedDirectoryRoute
-  '/leads': typeof AuthenticatedLeadsRoute
-  '/steel-alliance': typeof AuthenticatedSteelAllianceRoute
-  '/tenders': typeof AuthenticatedTendersRoute
-  '/errors/$error': typeof AuthenticatedErrorsErrorRoute
-  '/settings/account': typeof AuthenticatedSettingsAccountRoute
-  '/settings/appearance': typeof AuthenticatedSettingsAppearanceRoute
-  '/settings/display': typeof AuthenticatedSettingsDisplayRoute
-  '/settings/notifications': typeof AuthenticatedSettingsNotificationsRoute
-  '/apps/': typeof AuthenticatedAppsIndexRoute
-  '/chats/': typeof AuthenticatedChatsIndexRoute
-  '/help-center/': typeof AuthenticatedHelpCenterIndexRoute
-  '/settings/': typeof AuthenticatedSettingsIndexRoute
-  '/tasks/': typeof AuthenticatedTasksIndexRoute
-  '/users/': typeof AuthenticatedUsersIndexRoute
+  '/': typeof IndexRoute
+  '/$lang': typeof LangAuthenticatedRouteRouteWithChildren
+  '/$lang/settings': typeof LangAuthenticatedSettingsRouteRouteWithChildren
+  '/$lang/forgot-password': typeof LangauthForgotPasswordRoute
+  '/$lang/otp': typeof LangauthOtpRoute
+  '/$lang/sign-in': typeof LangauthSignInRoute
+  '/$lang/sign-in-2': typeof LangauthSignIn2Route
+  '/$lang/sign-up': typeof LangauthSignUpRoute
+  '/$lang/401': typeof Langerrors401Route
+  '/$lang/403': typeof Langerrors403Route
+  '/$lang/404': typeof Langerrors404Route
+  '/$lang/500': typeof Langerrors500Route
+  '/$lang/503': typeof Langerrors503Route
+  '/$lang/analytics': typeof LangAuthenticatedAnalyticsRoute
+  '/$lang/contact': typeof LangAuthenticatedContactRoute
+  '/$lang/directory': typeof LangAuthenticatedDirectoryRoute
+  '/$lang/leads': typeof LangAuthenticatedLeadsRoute
+  '/$lang/steel-alliance': typeof LangAuthenticatedSteelAllianceRoute
+  '/$lang/tenders': typeof LangAuthenticatedTendersRoute
+  '/$lang/': typeof LangAuthenticatedIndexRoute
+  '/$lang/errors/$error': typeof LangAuthenticatedErrorsErrorRoute
+  '/$lang/settings/account': typeof LangAuthenticatedSettingsAccountRoute
+  '/$lang/settings/appearance': typeof LangAuthenticatedSettingsAppearanceRoute
+  '/$lang/settings/display': typeof LangAuthenticatedSettingsDisplayRoute
+  '/$lang/settings/notifications': typeof LangAuthenticatedSettingsNotificationsRoute
+  '/$lang/apps/': typeof LangAuthenticatedAppsIndexRoute
+  '/$lang/chats/': typeof LangAuthenticatedChatsIndexRoute
+  '/$lang/help-center/': typeof LangAuthenticatedHelpCenterIndexRoute
+  '/$lang/settings/': typeof LangAuthenticatedSettingsIndexRoute
+  '/$lang/tasks/': typeof LangAuthenticatedTasksIndexRoute
+  '/$lang/users/': typeof LangAuthenticatedUsersIndexRoute
 }
 export interface FileRoutesByTo {
-  '/forgot-password': typeof authForgotPasswordRoute
-  '/otp': typeof authOtpRoute
-  '/sign-in': typeof authSignInRoute
-  '/sign-in-2': typeof authSignIn2Route
-  '/sign-up': typeof authSignUpRoute
-  '/401': typeof errors401Route
-  '/403': typeof errors403Route
-  '/404': typeof errors404Route
-  '/500': typeof errors500Route
-  '/503': typeof errors503Route
-  '/analytics': typeof AuthenticatedAnalyticsRoute
-  '/contact': typeof AuthenticatedContactRoute
-  '/directory': typeof AuthenticatedDirectoryRoute
-  '/leads': typeof AuthenticatedLeadsRoute
-  '/steel-alliance': typeof AuthenticatedSteelAllianceRoute
-  '/tenders': typeof AuthenticatedTendersRoute
-  '/': typeof AuthenticatedIndexRoute
-  '/errors/$error': typeof AuthenticatedErrorsErrorRoute
-  '/settings/account': typeof AuthenticatedSettingsAccountRoute
-  '/settings/appearance': typeof AuthenticatedSettingsAppearanceRoute
-  '/settings/display': typeof AuthenticatedSettingsDisplayRoute
-  '/settings/notifications': typeof AuthenticatedSettingsNotificationsRoute
-  '/apps': typeof AuthenticatedAppsIndexRoute
-  '/chats': typeof AuthenticatedChatsIndexRoute
-  '/help-center': typeof AuthenticatedHelpCenterIndexRoute
-  '/settings': typeof AuthenticatedSettingsIndexRoute
-  '/tasks': typeof AuthenticatedTasksIndexRoute
-  '/users': typeof AuthenticatedUsersIndexRoute
+  '/': typeof IndexRoute
+  '/$lang': typeof LangAuthenticatedIndexRoute
+  '/$lang/forgot-password': typeof LangauthForgotPasswordRoute
+  '/$lang/otp': typeof LangauthOtpRoute
+  '/$lang/sign-in': typeof LangauthSignInRoute
+  '/$lang/sign-in-2': typeof LangauthSignIn2Route
+  '/$lang/sign-up': typeof LangauthSignUpRoute
+  '/$lang/401': typeof Langerrors401Route
+  '/$lang/403': typeof Langerrors403Route
+  '/$lang/404': typeof Langerrors404Route
+  '/$lang/500': typeof Langerrors500Route
+  '/$lang/503': typeof Langerrors503Route
+  '/$lang/analytics': typeof LangAuthenticatedAnalyticsRoute
+  '/$lang/contact': typeof LangAuthenticatedContactRoute
+  '/$lang/directory': typeof LangAuthenticatedDirectoryRoute
+  '/$lang/leads': typeof LangAuthenticatedLeadsRoute
+  '/$lang/steel-alliance': typeof LangAuthenticatedSteelAllianceRoute
+  '/$lang/tenders': typeof LangAuthenticatedTendersRoute
+  '/$lang/errors/$error': typeof LangAuthenticatedErrorsErrorRoute
+  '/$lang/settings/account': typeof LangAuthenticatedSettingsAccountRoute
+  '/$lang/settings/appearance': typeof LangAuthenticatedSettingsAppearanceRoute
+  '/$lang/settings/display': typeof LangAuthenticatedSettingsDisplayRoute
+  '/$lang/settings/notifications': typeof LangAuthenticatedSettingsNotificationsRoute
+  '/$lang/apps': typeof LangAuthenticatedAppsIndexRoute
+  '/$lang/chats': typeof LangAuthenticatedChatsIndexRoute
+  '/$lang/help-center': typeof LangAuthenticatedHelpCenterIndexRoute
+  '/$lang/settings': typeof LangAuthenticatedSettingsIndexRoute
+  '/$lang/tasks': typeof LangAuthenticatedTasksIndexRoute
+  '/$lang/users': typeof LangAuthenticatedUsersIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
-  '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
-  '/_authenticated/settings': typeof AuthenticatedSettingsRouteRouteWithChildren
-  '/(auth)/forgot-password': typeof authForgotPasswordRoute
-  '/(auth)/otp': typeof authOtpRoute
-  '/(auth)/sign-in': typeof authSignInRoute
-  '/(auth)/sign-in-2': typeof authSignIn2Route
-  '/(auth)/sign-up': typeof authSignUpRoute
-  '/(errors)/401': typeof errors401Route
-  '/(errors)/403': typeof errors403Route
-  '/(errors)/404': typeof errors404Route
-  '/(errors)/500': typeof errors500Route
-  '/(errors)/503': typeof errors503Route
-  '/_authenticated/analytics': typeof AuthenticatedAnalyticsRoute
-  '/_authenticated/contact': typeof AuthenticatedContactRoute
-  '/_authenticated/directory': typeof AuthenticatedDirectoryRoute
-  '/_authenticated/leads': typeof AuthenticatedLeadsRoute
-  '/_authenticated/steel-alliance': typeof AuthenticatedSteelAllianceRoute
-  '/_authenticated/tenders': typeof AuthenticatedTendersRoute
-  '/_authenticated/': typeof AuthenticatedIndexRoute
-  '/_authenticated/errors/$error': typeof AuthenticatedErrorsErrorRoute
-  '/_authenticated/settings/account': typeof AuthenticatedSettingsAccountRoute
-  '/_authenticated/settings/appearance': typeof AuthenticatedSettingsAppearanceRoute
-  '/_authenticated/settings/display': typeof AuthenticatedSettingsDisplayRoute
-  '/_authenticated/settings/notifications': typeof AuthenticatedSettingsNotificationsRoute
-  '/_authenticated/apps/': typeof AuthenticatedAppsIndexRoute
-  '/_authenticated/chats/': typeof AuthenticatedChatsIndexRoute
-  '/_authenticated/help-center/': typeof AuthenticatedHelpCenterIndexRoute
-  '/_authenticated/settings/': typeof AuthenticatedSettingsIndexRoute
-  '/_authenticated/tasks/': typeof AuthenticatedTasksIndexRoute
-  '/_authenticated/users/': typeof AuthenticatedUsersIndexRoute
+  '/': typeof IndexRoute
+  '/$lang': typeof LangRouteRouteWithChildren
+  '/$lang/_authenticated': typeof LangAuthenticatedRouteRouteWithChildren
+  '/$lang/_authenticated/settings': typeof LangAuthenticatedSettingsRouteRouteWithChildren
+  '/$lang/(auth)/forgot-password': typeof LangauthForgotPasswordRoute
+  '/$lang/(auth)/otp': typeof LangauthOtpRoute
+  '/$lang/(auth)/sign-in': typeof LangauthSignInRoute
+  '/$lang/(auth)/sign-in-2': typeof LangauthSignIn2Route
+  '/$lang/(auth)/sign-up': typeof LangauthSignUpRoute
+  '/$lang/(errors)/401': typeof Langerrors401Route
+  '/$lang/(errors)/403': typeof Langerrors403Route
+  '/$lang/(errors)/404': typeof Langerrors404Route
+  '/$lang/(errors)/500': typeof Langerrors500Route
+  '/$lang/(errors)/503': typeof Langerrors503Route
+  '/$lang/_authenticated/analytics': typeof LangAuthenticatedAnalyticsRoute
+  '/$lang/_authenticated/contact': typeof LangAuthenticatedContactRoute
+  '/$lang/_authenticated/directory': typeof LangAuthenticatedDirectoryRoute
+  '/$lang/_authenticated/leads': typeof LangAuthenticatedLeadsRoute
+  '/$lang/_authenticated/steel-alliance': typeof LangAuthenticatedSteelAllianceRoute
+  '/$lang/_authenticated/tenders': typeof LangAuthenticatedTendersRoute
+  '/$lang/_authenticated/': typeof LangAuthenticatedIndexRoute
+  '/$lang/_authenticated/errors/$error': typeof LangAuthenticatedErrorsErrorRoute
+  '/$lang/_authenticated/settings/account': typeof LangAuthenticatedSettingsAccountRoute
+  '/$lang/_authenticated/settings/appearance': typeof LangAuthenticatedSettingsAppearanceRoute
+  '/$lang/_authenticated/settings/display': typeof LangAuthenticatedSettingsDisplayRoute
+  '/$lang/_authenticated/settings/notifications': typeof LangAuthenticatedSettingsNotificationsRoute
+  '/$lang/_authenticated/apps/': typeof LangAuthenticatedAppsIndexRoute
+  '/$lang/_authenticated/chats/': typeof LangAuthenticatedChatsIndexRoute
+  '/$lang/_authenticated/help-center/': typeof LangAuthenticatedHelpCenterIndexRoute
+  '/$lang/_authenticated/settings/': typeof LangAuthenticatedSettingsIndexRoute
+  '/$lang/_authenticated/tasks/': typeof LangAuthenticatedTasksIndexRoute
+  '/$lang/_authenticated/users/': typeof LangAuthenticatedUsersIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
-    | '/settings'
-    | '/forgot-password'
-    | '/otp'
-    | '/sign-in'
-    | '/sign-in-2'
-    | '/sign-up'
-    | '/401'
-    | '/403'
-    | '/404'
-    | '/500'
-    | '/503'
-    | '/analytics'
-    | '/contact'
-    | '/directory'
-    | '/leads'
-    | '/steel-alliance'
-    | '/tenders'
-    | '/errors/$error'
-    | '/settings/account'
-    | '/settings/appearance'
-    | '/settings/display'
-    | '/settings/notifications'
-    | '/apps/'
-    | '/chats/'
-    | '/help-center/'
-    | '/settings/'
-    | '/tasks/'
-    | '/users/'
+    | '/$lang'
+    | '/$lang/settings'
+    | '/$lang/forgot-password'
+    | '/$lang/otp'
+    | '/$lang/sign-in'
+    | '/$lang/sign-in-2'
+    | '/$lang/sign-up'
+    | '/$lang/401'
+    | '/$lang/403'
+    | '/$lang/404'
+    | '/$lang/500'
+    | '/$lang/503'
+    | '/$lang/analytics'
+    | '/$lang/contact'
+    | '/$lang/directory'
+    | '/$lang/leads'
+    | '/$lang/steel-alliance'
+    | '/$lang/tenders'
+    | '/$lang/'
+    | '/$lang/errors/$error'
+    | '/$lang/settings/account'
+    | '/$lang/settings/appearance'
+    | '/$lang/settings/display'
+    | '/$lang/settings/notifications'
+    | '/$lang/apps/'
+    | '/$lang/chats/'
+    | '/$lang/help-center/'
+    | '/$lang/settings/'
+    | '/$lang/tasks/'
+    | '/$lang/users/'
   fileRoutesByTo: FileRoutesByTo
   to:
-    | '/forgot-password'
-    | '/otp'
-    | '/sign-in'
-    | '/sign-in-2'
-    | '/sign-up'
-    | '/401'
-    | '/403'
-    | '/404'
-    | '/500'
-    | '/503'
-    | '/analytics'
-    | '/contact'
-    | '/directory'
-    | '/leads'
-    | '/steel-alliance'
-    | '/tenders'
     | '/'
-    | '/errors/$error'
-    | '/settings/account'
-    | '/settings/appearance'
-    | '/settings/display'
-    | '/settings/notifications'
-    | '/apps'
-    | '/chats'
-    | '/help-center'
-    | '/settings'
-    | '/tasks'
-    | '/users'
+    | '/$lang'
+    | '/$lang/forgot-password'
+    | '/$lang/otp'
+    | '/$lang/sign-in'
+    | '/$lang/sign-in-2'
+    | '/$lang/sign-up'
+    | '/$lang/401'
+    | '/$lang/403'
+    | '/$lang/404'
+    | '/$lang/500'
+    | '/$lang/503'
+    | '/$lang/analytics'
+    | '/$lang/contact'
+    | '/$lang/directory'
+    | '/$lang/leads'
+    | '/$lang/steel-alliance'
+    | '/$lang/tenders'
+    | '/$lang/errors/$error'
+    | '/$lang/settings/account'
+    | '/$lang/settings/appearance'
+    | '/$lang/settings/display'
+    | '/$lang/settings/notifications'
+    | '/$lang/apps'
+    | '/$lang/chats'
+    | '/$lang/help-center'
+    | '/$lang/settings'
+    | '/$lang/tasks'
+    | '/$lang/users'
   id:
     | '__root__'
-    | '/_authenticated'
-    | '/_authenticated/settings'
-    | '/(auth)/forgot-password'
-    | '/(auth)/otp'
-    | '/(auth)/sign-in'
-    | '/(auth)/sign-in-2'
-    | '/(auth)/sign-up'
-    | '/(errors)/401'
-    | '/(errors)/403'
-    | '/(errors)/404'
-    | '/(errors)/500'
-    | '/(errors)/503'
-    | '/_authenticated/analytics'
-    | '/_authenticated/contact'
-    | '/_authenticated/directory'
-    | '/_authenticated/leads'
-    | '/_authenticated/steel-alliance'
-    | '/_authenticated/tenders'
-    | '/_authenticated/'
-    | '/_authenticated/errors/$error'
-    | '/_authenticated/settings/account'
-    | '/_authenticated/settings/appearance'
-    | '/_authenticated/settings/display'
-    | '/_authenticated/settings/notifications'
-    | '/_authenticated/apps/'
-    | '/_authenticated/chats/'
-    | '/_authenticated/help-center/'
-    | '/_authenticated/settings/'
-    | '/_authenticated/tasks/'
-    | '/_authenticated/users/'
+    | '/'
+    | '/$lang'
+    | '/$lang/_authenticated'
+    | '/$lang/_authenticated/settings'
+    | '/$lang/(auth)/forgot-password'
+    | '/$lang/(auth)/otp'
+    | '/$lang/(auth)/sign-in'
+    | '/$lang/(auth)/sign-in-2'
+    | '/$lang/(auth)/sign-up'
+    | '/$lang/(errors)/401'
+    | '/$lang/(errors)/403'
+    | '/$lang/(errors)/404'
+    | '/$lang/(errors)/500'
+    | '/$lang/(errors)/503'
+    | '/$lang/_authenticated/analytics'
+    | '/$lang/_authenticated/contact'
+    | '/$lang/_authenticated/directory'
+    | '/$lang/_authenticated/leads'
+    | '/$lang/_authenticated/steel-alliance'
+    | '/$lang/_authenticated/tenders'
+    | '/$lang/_authenticated/'
+    | '/$lang/_authenticated/errors/$error'
+    | '/$lang/_authenticated/settings/account'
+    | '/$lang/_authenticated/settings/appearance'
+    | '/$lang/_authenticated/settings/display'
+    | '/$lang/_authenticated/settings/notifications'
+    | '/$lang/_authenticated/apps/'
+    | '/$lang/_authenticated/chats/'
+    | '/$lang/_authenticated/help-center/'
+    | '/$lang/_authenticated/settings/'
+    | '/$lang/_authenticated/tasks/'
+    | '/$lang/_authenticated/users/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
-  AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
-  authForgotPasswordRoute: typeof authForgotPasswordRoute
-  authOtpRoute: typeof authOtpRoute
-  authSignInRoute: typeof authSignInRoute
-  authSignIn2Route: typeof authSignIn2Route
-  authSignUpRoute: typeof authSignUpRoute
-  errors401Route: typeof errors401Route
-  errors403Route: typeof errors403Route
-  errors404Route: typeof errors404Route
-  errors500Route: typeof errors500Route
-  errors503Route: typeof errors503Route
+  IndexRoute: typeof IndexRoute
+  LangRouteRoute: typeof LangRouteRouteWithChildren
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/_authenticated': {
-      id: '/_authenticated'
+    '/$lang': {
+      id: '/$lang'
+      path: '/$lang'
+      fullPath: '/$lang'
+      preLoaderRoute: typeof LangRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$lang/_authenticated': {
+      id: '/$lang/_authenticated'
       path: ''
-      fullPath: '/'
-      preLoaderRoute: typeof AuthenticatedRouteRouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/$lang'
+      preLoaderRoute: typeof LangAuthenticatedRouteRouteImport
+      parentRoute: typeof LangRouteRoute
     }
-    '/_authenticated/': {
-      id: '/_authenticated/'
+    '/$lang/_authenticated/': {
+      id: '/$lang/_authenticated/'
       path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof AuthenticatedIndexRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/'
+      preLoaderRoute: typeof LangAuthenticatedIndexRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
-    '/_authenticated/tenders': {
-      id: '/_authenticated/tenders'
+    '/$lang/_authenticated/tenders': {
+      id: '/$lang/_authenticated/tenders'
       path: '/tenders'
-      fullPath: '/tenders'
-      preLoaderRoute: typeof AuthenticatedTendersRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/tenders'
+      preLoaderRoute: typeof LangAuthenticatedTendersRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
-    '/_authenticated/steel-alliance': {
-      id: '/_authenticated/steel-alliance'
+    '/$lang/_authenticated/steel-alliance': {
+      id: '/$lang/_authenticated/steel-alliance'
       path: '/steel-alliance'
-      fullPath: '/steel-alliance'
-      preLoaderRoute: typeof AuthenticatedSteelAllianceRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/steel-alliance'
+      preLoaderRoute: typeof LangAuthenticatedSteelAllianceRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
-    '/_authenticated/leads': {
-      id: '/_authenticated/leads'
+    '/$lang/_authenticated/leads': {
+      id: '/$lang/_authenticated/leads'
       path: '/leads'
-      fullPath: '/leads'
-      preLoaderRoute: typeof AuthenticatedLeadsRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/leads'
+      preLoaderRoute: typeof LangAuthenticatedLeadsRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
-    '/_authenticated/directory': {
-      id: '/_authenticated/directory'
+    '/$lang/_authenticated/directory': {
+      id: '/$lang/_authenticated/directory'
       path: '/directory'
-      fullPath: '/directory'
-      preLoaderRoute: typeof AuthenticatedDirectoryRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/directory'
+      preLoaderRoute: typeof LangAuthenticatedDirectoryRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
-    '/_authenticated/contact': {
-      id: '/_authenticated/contact'
+    '/$lang/_authenticated/contact': {
+      id: '/$lang/_authenticated/contact'
       path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof AuthenticatedContactRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/contact'
+      preLoaderRoute: typeof LangAuthenticatedContactRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
-    '/_authenticated/analytics': {
-      id: '/_authenticated/analytics'
+    '/$lang/_authenticated/analytics': {
+      id: '/$lang/_authenticated/analytics'
       path: '/analytics'
-      fullPath: '/analytics'
-      preLoaderRoute: typeof AuthenticatedAnalyticsRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/analytics'
+      preLoaderRoute: typeof LangAuthenticatedAnalyticsRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
-    '/(errors)/503': {
-      id: '/(errors)/503'
+    '/$lang/(errors)/503': {
+      id: '/$lang/(errors)/503'
       path: '/503'
-      fullPath: '/503'
-      preLoaderRoute: typeof errors503RouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/$lang/503'
+      preLoaderRoute: typeof Langerrors503RouteImport
+      parentRoute: typeof LangRouteRoute
     }
-    '/(errors)/500': {
-      id: '/(errors)/500'
+    '/$lang/(errors)/500': {
+      id: '/$lang/(errors)/500'
       path: '/500'
-      fullPath: '/500'
-      preLoaderRoute: typeof errors500RouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/$lang/500'
+      preLoaderRoute: typeof Langerrors500RouteImport
+      parentRoute: typeof LangRouteRoute
     }
-    '/(errors)/404': {
-      id: '/(errors)/404'
+    '/$lang/(errors)/404': {
+      id: '/$lang/(errors)/404'
       path: '/404'
-      fullPath: '/404'
-      preLoaderRoute: typeof errors404RouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/$lang/404'
+      preLoaderRoute: typeof Langerrors404RouteImport
+      parentRoute: typeof LangRouteRoute
     }
-    '/(errors)/403': {
-      id: '/(errors)/403'
+    '/$lang/(errors)/403': {
+      id: '/$lang/(errors)/403'
       path: '/403'
-      fullPath: '/403'
-      preLoaderRoute: typeof errors403RouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/$lang/403'
+      preLoaderRoute: typeof Langerrors403RouteImport
+      parentRoute: typeof LangRouteRoute
     }
-    '/(errors)/401': {
-      id: '/(errors)/401'
+    '/$lang/(errors)/401': {
+      id: '/$lang/(errors)/401'
       path: '/401'
-      fullPath: '/401'
-      preLoaderRoute: typeof errors401RouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/$lang/401'
+      preLoaderRoute: typeof Langerrors401RouteImport
+      parentRoute: typeof LangRouteRoute
     }
-    '/(auth)/sign-up': {
-      id: '/(auth)/sign-up'
+    '/$lang/(auth)/sign-up': {
+      id: '/$lang/(auth)/sign-up'
       path: '/sign-up'
-      fullPath: '/sign-up'
-      preLoaderRoute: typeof authSignUpRouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/$lang/sign-up'
+      preLoaderRoute: typeof LangauthSignUpRouteImport
+      parentRoute: typeof LangRouteRoute
     }
-    '/(auth)/sign-in-2': {
-      id: '/(auth)/sign-in-2'
+    '/$lang/(auth)/sign-in-2': {
+      id: '/$lang/(auth)/sign-in-2'
       path: '/sign-in-2'
-      fullPath: '/sign-in-2'
-      preLoaderRoute: typeof authSignIn2RouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/$lang/sign-in-2'
+      preLoaderRoute: typeof LangauthSignIn2RouteImport
+      parentRoute: typeof LangRouteRoute
     }
-    '/(auth)/sign-in': {
-      id: '/(auth)/sign-in'
+    '/$lang/(auth)/sign-in': {
+      id: '/$lang/(auth)/sign-in'
       path: '/sign-in'
-      fullPath: '/sign-in'
-      preLoaderRoute: typeof authSignInRouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/$lang/sign-in'
+      preLoaderRoute: typeof LangauthSignInRouteImport
+      parentRoute: typeof LangRouteRoute
     }
-    '/(auth)/otp': {
-      id: '/(auth)/otp'
+    '/$lang/(auth)/otp': {
+      id: '/$lang/(auth)/otp'
       path: '/otp'
-      fullPath: '/otp'
-      preLoaderRoute: typeof authOtpRouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/$lang/otp'
+      preLoaderRoute: typeof LangauthOtpRouteImport
+      parentRoute: typeof LangRouteRoute
     }
-    '/(auth)/forgot-password': {
-      id: '/(auth)/forgot-password'
+    '/$lang/(auth)/forgot-password': {
+      id: '/$lang/(auth)/forgot-password'
       path: '/forgot-password'
-      fullPath: '/forgot-password'
-      preLoaderRoute: typeof authForgotPasswordRouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/$lang/forgot-password'
+      preLoaderRoute: typeof LangauthForgotPasswordRouteImport
+      parentRoute: typeof LangRouteRoute
     }
-    '/_authenticated/settings': {
-      id: '/_authenticated/settings'
+    '/$lang/_authenticated/settings': {
+      id: '/$lang/_authenticated/settings'
       path: '/settings'
-      fullPath: '/settings'
-      preLoaderRoute: typeof AuthenticatedSettingsRouteRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/settings'
+      preLoaderRoute: typeof LangAuthenticatedSettingsRouteRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
-    '/_authenticated/users/': {
-      id: '/_authenticated/users/'
+    '/$lang/_authenticated/users/': {
+      id: '/$lang/_authenticated/users/'
       path: '/users'
-      fullPath: '/users/'
-      preLoaderRoute: typeof AuthenticatedUsersIndexRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/users/'
+      preLoaderRoute: typeof LangAuthenticatedUsersIndexRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
-    '/_authenticated/tasks/': {
-      id: '/_authenticated/tasks/'
+    '/$lang/_authenticated/tasks/': {
+      id: '/$lang/_authenticated/tasks/'
       path: '/tasks'
-      fullPath: '/tasks/'
-      preLoaderRoute: typeof AuthenticatedTasksIndexRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/tasks/'
+      preLoaderRoute: typeof LangAuthenticatedTasksIndexRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
-    '/_authenticated/settings/': {
-      id: '/_authenticated/settings/'
+    '/$lang/_authenticated/settings/': {
+      id: '/$lang/_authenticated/settings/'
       path: '/'
-      fullPath: '/settings/'
-      preLoaderRoute: typeof AuthenticatedSettingsIndexRouteImport
-      parentRoute: typeof AuthenticatedSettingsRouteRoute
+      fullPath: '/$lang/settings/'
+      preLoaderRoute: typeof LangAuthenticatedSettingsIndexRouteImport
+      parentRoute: typeof LangAuthenticatedSettingsRouteRoute
     }
-    '/_authenticated/help-center/': {
-      id: '/_authenticated/help-center/'
+    '/$lang/_authenticated/help-center/': {
+      id: '/$lang/_authenticated/help-center/'
       path: '/help-center'
-      fullPath: '/help-center/'
-      preLoaderRoute: typeof AuthenticatedHelpCenterIndexRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/help-center/'
+      preLoaderRoute: typeof LangAuthenticatedHelpCenterIndexRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
-    '/_authenticated/chats/': {
-      id: '/_authenticated/chats/'
+    '/$lang/_authenticated/chats/': {
+      id: '/$lang/_authenticated/chats/'
       path: '/chats'
-      fullPath: '/chats/'
-      preLoaderRoute: typeof AuthenticatedChatsIndexRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/chats/'
+      preLoaderRoute: typeof LangAuthenticatedChatsIndexRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
-    '/_authenticated/apps/': {
-      id: '/_authenticated/apps/'
+    '/$lang/_authenticated/apps/': {
+      id: '/$lang/_authenticated/apps/'
       path: '/apps'
-      fullPath: '/apps/'
-      preLoaderRoute: typeof AuthenticatedAppsIndexRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/apps/'
+      preLoaderRoute: typeof LangAuthenticatedAppsIndexRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
-    '/_authenticated/settings/notifications': {
-      id: '/_authenticated/settings/notifications'
+    '/$lang/_authenticated/settings/notifications': {
+      id: '/$lang/_authenticated/settings/notifications'
       path: '/notifications'
-      fullPath: '/settings/notifications'
-      preLoaderRoute: typeof AuthenticatedSettingsNotificationsRouteImport
-      parentRoute: typeof AuthenticatedSettingsRouteRoute
+      fullPath: '/$lang/settings/notifications'
+      preLoaderRoute: typeof LangAuthenticatedSettingsNotificationsRouteImport
+      parentRoute: typeof LangAuthenticatedSettingsRouteRoute
     }
-    '/_authenticated/settings/display': {
-      id: '/_authenticated/settings/display'
+    '/$lang/_authenticated/settings/display': {
+      id: '/$lang/_authenticated/settings/display'
       path: '/display'
-      fullPath: '/settings/display'
-      preLoaderRoute: typeof AuthenticatedSettingsDisplayRouteImport
-      parentRoute: typeof AuthenticatedSettingsRouteRoute
+      fullPath: '/$lang/settings/display'
+      preLoaderRoute: typeof LangAuthenticatedSettingsDisplayRouteImport
+      parentRoute: typeof LangAuthenticatedSettingsRouteRoute
     }
-    '/_authenticated/settings/appearance': {
-      id: '/_authenticated/settings/appearance'
+    '/$lang/_authenticated/settings/appearance': {
+      id: '/$lang/_authenticated/settings/appearance'
       path: '/appearance'
-      fullPath: '/settings/appearance'
-      preLoaderRoute: typeof AuthenticatedSettingsAppearanceRouteImport
-      parentRoute: typeof AuthenticatedSettingsRouteRoute
+      fullPath: '/$lang/settings/appearance'
+      preLoaderRoute: typeof LangAuthenticatedSettingsAppearanceRouteImport
+      parentRoute: typeof LangAuthenticatedSettingsRouteRoute
     }
-    '/_authenticated/settings/account': {
-      id: '/_authenticated/settings/account'
+    '/$lang/_authenticated/settings/account': {
+      id: '/$lang/_authenticated/settings/account'
       path: '/account'
-      fullPath: '/settings/account'
-      preLoaderRoute: typeof AuthenticatedSettingsAccountRouteImport
-      parentRoute: typeof AuthenticatedSettingsRouteRoute
+      fullPath: '/$lang/settings/account'
+      preLoaderRoute: typeof LangAuthenticatedSettingsAccountRouteImport
+      parentRoute: typeof LangAuthenticatedSettingsRouteRoute
     }
-    '/_authenticated/errors/$error': {
-      id: '/_authenticated/errors/$error'
+    '/$lang/_authenticated/errors/$error': {
+      id: '/$lang/_authenticated/errors/$error'
       path: '/errors/$error'
-      fullPath: '/errors/$error'
-      preLoaderRoute: typeof AuthenticatedErrorsErrorRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+      fullPath: '/$lang/errors/$error'
+      preLoaderRoute: typeof LangAuthenticatedErrorsErrorRouteImport
+      parentRoute: typeof LangAuthenticatedRouteRoute
     }
   }
 }
 
-interface AuthenticatedSettingsRouteRouteChildren {
-  AuthenticatedSettingsAccountRoute: typeof AuthenticatedSettingsAccountRoute
-  AuthenticatedSettingsAppearanceRoute: typeof AuthenticatedSettingsAppearanceRoute
-  AuthenticatedSettingsDisplayRoute: typeof AuthenticatedSettingsDisplayRoute
-  AuthenticatedSettingsNotificationsRoute: typeof AuthenticatedSettingsNotificationsRoute
-  AuthenticatedSettingsIndexRoute: typeof AuthenticatedSettingsIndexRoute
+interface LangAuthenticatedSettingsRouteRouteChildren {
+  LangAuthenticatedSettingsAccountRoute: typeof LangAuthenticatedSettingsAccountRoute
+  LangAuthenticatedSettingsAppearanceRoute: typeof LangAuthenticatedSettingsAppearanceRoute
+  LangAuthenticatedSettingsDisplayRoute: typeof LangAuthenticatedSettingsDisplayRoute
+  LangAuthenticatedSettingsNotificationsRoute: typeof LangAuthenticatedSettingsNotificationsRoute
+  LangAuthenticatedSettingsIndexRoute: typeof LangAuthenticatedSettingsIndexRoute
 }
 
-const AuthenticatedSettingsRouteRouteChildren: AuthenticatedSettingsRouteRouteChildren =
+const LangAuthenticatedSettingsRouteRouteChildren: LangAuthenticatedSettingsRouteRouteChildren =
   {
-    AuthenticatedSettingsAccountRoute: AuthenticatedSettingsAccountRoute,
-    AuthenticatedSettingsAppearanceRoute: AuthenticatedSettingsAppearanceRoute,
-    AuthenticatedSettingsDisplayRoute: AuthenticatedSettingsDisplayRoute,
-    AuthenticatedSettingsNotificationsRoute:
-      AuthenticatedSettingsNotificationsRoute,
-    AuthenticatedSettingsIndexRoute: AuthenticatedSettingsIndexRoute,
+    LangAuthenticatedSettingsAccountRoute:
+      LangAuthenticatedSettingsAccountRoute,
+    LangAuthenticatedSettingsAppearanceRoute:
+      LangAuthenticatedSettingsAppearanceRoute,
+    LangAuthenticatedSettingsDisplayRoute:
+      LangAuthenticatedSettingsDisplayRoute,
+    LangAuthenticatedSettingsNotificationsRoute:
+      LangAuthenticatedSettingsNotificationsRoute,
+    LangAuthenticatedSettingsIndexRoute: LangAuthenticatedSettingsIndexRoute,
   }
 
-const AuthenticatedSettingsRouteRouteWithChildren =
-  AuthenticatedSettingsRouteRoute._addFileChildren(
-    AuthenticatedSettingsRouteRouteChildren,
+const LangAuthenticatedSettingsRouteRouteWithChildren =
+  LangAuthenticatedSettingsRouteRoute._addFileChildren(
+    LangAuthenticatedSettingsRouteRouteChildren,
   )
 
-interface AuthenticatedRouteRouteChildren {
-  AuthenticatedSettingsRouteRoute: typeof AuthenticatedSettingsRouteRouteWithChildren
-  AuthenticatedAnalyticsRoute: typeof AuthenticatedAnalyticsRoute
-  AuthenticatedContactRoute: typeof AuthenticatedContactRoute
-  AuthenticatedDirectoryRoute: typeof AuthenticatedDirectoryRoute
-  AuthenticatedLeadsRoute: typeof AuthenticatedLeadsRoute
-  AuthenticatedSteelAllianceRoute: typeof AuthenticatedSteelAllianceRoute
-  AuthenticatedTendersRoute: typeof AuthenticatedTendersRoute
-  AuthenticatedIndexRoute: typeof AuthenticatedIndexRoute
-  AuthenticatedErrorsErrorRoute: typeof AuthenticatedErrorsErrorRoute
-  AuthenticatedAppsIndexRoute: typeof AuthenticatedAppsIndexRoute
-  AuthenticatedChatsIndexRoute: typeof AuthenticatedChatsIndexRoute
-  AuthenticatedHelpCenterIndexRoute: typeof AuthenticatedHelpCenterIndexRoute
-  AuthenticatedTasksIndexRoute: typeof AuthenticatedTasksIndexRoute
-  AuthenticatedUsersIndexRoute: typeof AuthenticatedUsersIndexRoute
+interface LangAuthenticatedRouteRouteChildren {
+  LangAuthenticatedSettingsRouteRoute: typeof LangAuthenticatedSettingsRouteRouteWithChildren
+  LangAuthenticatedAnalyticsRoute: typeof LangAuthenticatedAnalyticsRoute
+  LangAuthenticatedContactRoute: typeof LangAuthenticatedContactRoute
+  LangAuthenticatedDirectoryRoute: typeof LangAuthenticatedDirectoryRoute
+  LangAuthenticatedLeadsRoute: typeof LangAuthenticatedLeadsRoute
+  LangAuthenticatedSteelAllianceRoute: typeof LangAuthenticatedSteelAllianceRoute
+  LangAuthenticatedTendersRoute: typeof LangAuthenticatedTendersRoute
+  LangAuthenticatedIndexRoute: typeof LangAuthenticatedIndexRoute
+  LangAuthenticatedErrorsErrorRoute: typeof LangAuthenticatedErrorsErrorRoute
+  LangAuthenticatedAppsIndexRoute: typeof LangAuthenticatedAppsIndexRoute
+  LangAuthenticatedChatsIndexRoute: typeof LangAuthenticatedChatsIndexRoute
+  LangAuthenticatedHelpCenterIndexRoute: typeof LangAuthenticatedHelpCenterIndexRoute
+  LangAuthenticatedTasksIndexRoute: typeof LangAuthenticatedTasksIndexRoute
+  LangAuthenticatedUsersIndexRoute: typeof LangAuthenticatedUsersIndexRoute
 }
 
-const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
-  AuthenticatedSettingsRouteRoute: AuthenticatedSettingsRouteRouteWithChildren,
-  AuthenticatedAnalyticsRoute: AuthenticatedAnalyticsRoute,
-  AuthenticatedContactRoute: AuthenticatedContactRoute,
-  AuthenticatedDirectoryRoute: AuthenticatedDirectoryRoute,
-  AuthenticatedLeadsRoute: AuthenticatedLeadsRoute,
-  AuthenticatedSteelAllianceRoute: AuthenticatedSteelAllianceRoute,
-  AuthenticatedTendersRoute: AuthenticatedTendersRoute,
-  AuthenticatedIndexRoute: AuthenticatedIndexRoute,
-  AuthenticatedErrorsErrorRoute: AuthenticatedErrorsErrorRoute,
-  AuthenticatedAppsIndexRoute: AuthenticatedAppsIndexRoute,
-  AuthenticatedChatsIndexRoute: AuthenticatedChatsIndexRoute,
-  AuthenticatedHelpCenterIndexRoute: AuthenticatedHelpCenterIndexRoute,
-  AuthenticatedTasksIndexRoute: AuthenticatedTasksIndexRoute,
-  AuthenticatedUsersIndexRoute: AuthenticatedUsersIndexRoute,
+const LangAuthenticatedRouteRouteChildren: LangAuthenticatedRouteRouteChildren =
+  {
+    LangAuthenticatedSettingsRouteRoute:
+      LangAuthenticatedSettingsRouteRouteWithChildren,
+    LangAuthenticatedAnalyticsRoute: LangAuthenticatedAnalyticsRoute,
+    LangAuthenticatedContactRoute: LangAuthenticatedContactRoute,
+    LangAuthenticatedDirectoryRoute: LangAuthenticatedDirectoryRoute,
+    LangAuthenticatedLeadsRoute: LangAuthenticatedLeadsRoute,
+    LangAuthenticatedSteelAllianceRoute: LangAuthenticatedSteelAllianceRoute,
+    LangAuthenticatedTendersRoute: LangAuthenticatedTendersRoute,
+    LangAuthenticatedIndexRoute: LangAuthenticatedIndexRoute,
+    LangAuthenticatedErrorsErrorRoute: LangAuthenticatedErrorsErrorRoute,
+    LangAuthenticatedAppsIndexRoute: LangAuthenticatedAppsIndexRoute,
+    LangAuthenticatedChatsIndexRoute: LangAuthenticatedChatsIndexRoute,
+    LangAuthenticatedHelpCenterIndexRoute:
+      LangAuthenticatedHelpCenterIndexRoute,
+    LangAuthenticatedTasksIndexRoute: LangAuthenticatedTasksIndexRoute,
+    LangAuthenticatedUsersIndexRoute: LangAuthenticatedUsersIndexRoute,
+  }
+
+const LangAuthenticatedRouteRouteWithChildren =
+  LangAuthenticatedRouteRoute._addFileChildren(
+    LangAuthenticatedRouteRouteChildren,
+  )
+
+interface LangRouteRouteChildren {
+  LangAuthenticatedRouteRoute: typeof LangAuthenticatedRouteRouteWithChildren
+  LangauthForgotPasswordRoute: typeof LangauthForgotPasswordRoute
+  LangauthOtpRoute: typeof LangauthOtpRoute
+  LangauthSignInRoute: typeof LangauthSignInRoute
+  LangauthSignIn2Route: typeof LangauthSignIn2Route
+  LangauthSignUpRoute: typeof LangauthSignUpRoute
+  Langerrors401Route: typeof Langerrors401Route
+  Langerrors403Route: typeof Langerrors403Route
+  Langerrors404Route: typeof Langerrors404Route
+  Langerrors500Route: typeof Langerrors500Route
+  Langerrors503Route: typeof Langerrors503Route
 }
 
-const AuthenticatedRouteRouteWithChildren =
-  AuthenticatedRouteRoute._addFileChildren(AuthenticatedRouteRouteChildren)
+const LangRouteRouteChildren: LangRouteRouteChildren = {
+  LangAuthenticatedRouteRoute: LangAuthenticatedRouteRouteWithChildren,
+  LangauthForgotPasswordRoute: LangauthForgotPasswordRoute,
+  LangauthOtpRoute: LangauthOtpRoute,
+  LangauthSignInRoute: LangauthSignInRoute,
+  LangauthSignIn2Route: LangauthSignIn2Route,
+  LangauthSignUpRoute: LangauthSignUpRoute,
+  Langerrors401Route: Langerrors401Route,
+  Langerrors403Route: Langerrors403Route,
+  Langerrors404Route: Langerrors404Route,
+  Langerrors500Route: Langerrors500Route,
+  Langerrors503Route: Langerrors503Route,
+}
+
+const LangRouteRouteWithChildren = LangRouteRoute._addFileChildren(
+  LangRouteRouteChildren,
+)
 
 const rootRouteChildren: RootRouteChildren = {
-  AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
-  authForgotPasswordRoute: authForgotPasswordRoute,
-  authOtpRoute: authOtpRoute,
-  authSignInRoute: authSignInRoute,
-  authSignIn2Route: authSignIn2Route,
-  authSignUpRoute: authSignUpRoute,
-  errors401Route: errors401Route,
-  errors403Route: errors403Route,
-  errors404Route: errors404Route,
-  errors500Route: errors500Route,
-  errors503Route: errors503Route,
+  IndexRoute: IndexRoute,
+  LangRouteRoute: LangRouteRouteWithChildren,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

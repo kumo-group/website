@@ -3,6 +3,7 @@ import { Outlet, useRouterState } from '@tanstack/react-router'
 import { getCookie } from '@/lib/cookies'
 import { cn } from '@/lib/utils'
 import { siteConfig } from '@/config/site'
+import { stripLang } from '@/lib/locale-path'
 import { LayoutProvider } from '@/context/layout-provider'
 import { SearchProvider } from '@/context/search-provider'
 import { SidebarInset, SidebarProvider } from '@/components/ui/sidebar'
@@ -28,13 +29,14 @@ export function AuthenticatedLayout({ children }: AuthenticatedLayoutProps) {
   })
 
   const { t } = useTranslation()
+  const barePath = stripLang(pathname)
   const topNav = siteConfig.topNav.map((item) => ({
     title: t(item.titleKey),
     href: item.href,
     isActive:
       item.href === '/'
-        ? pathname === '/'
-        : pathname.startsWith(item.href),
+        ? barePath === '/'
+        : barePath.startsWith(item.href),
   }))
   return (
     <SearchProvider>

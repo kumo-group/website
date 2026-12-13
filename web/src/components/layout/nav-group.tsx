@@ -32,10 +32,11 @@ import {
   type NavLink,
   type NavGroup as NavGroupProps,
 } from './types'
+import { stripLang, useRouteLang } from '@/lib/locale-path'
 
 export function NavGroup({ title, items }: NavGroupProps) {
   const { state, isMobile } = useSidebar()
-  const href = useLocation({ select: (location) => location.href })
+  const href = useLocation({ select: (location) => stripLang(location.pathname) })
   return (
     <SidebarGroup>
       <SidebarGroupLabel>{title}</SidebarGroupLabel>
@@ -64,6 +65,7 @@ function NavBadge({ children }: { children: ReactNode }) {
 
 function SidebarMenuLink({ item, href }: { item: NavLink; href: string }) {
   const { setOpenMobile } = useSidebar()
+  const lang = useRouteLang()
   return (
     <SidebarMenuItem>
       <SidebarMenuButton
@@ -71,7 +73,11 @@ function SidebarMenuLink({ item, href }: { item: NavLink; href: string }) {
         isActive={checkIsActive(href, item)}
         tooltip={item.title}
       >
-        <Link to={item.url} onClick={() => setOpenMobile(false)}>
+        <Link
+          to={item.url === '/' ? '/$lang' : (`/$lang${item.url}` as '/$lang')}
+          params={{ lang }}
+          onClick={() => setOpenMobile(false)}
+        >
           {item.icon && <item.icon />}
           <span>{item.title}</span>
           {item.badge && <NavBadge>{item.badge}</NavBadge>}
@@ -89,6 +95,7 @@ function SidebarMenuCollapsible({
   href: string
 }) {
   const { setOpenMobile } = useSidebar()
+  const lang = useRouteLang()
   return (
     <Collapsible
       asChild
@@ -112,7 +119,15 @@ function SidebarMenuCollapsible({
                   asChild
                   isActive={checkIsActive(href, subItem)}
                 >
-                  <Link to={subItem.url} onClick={() => setOpenMobile(false)}>
+                  <Link
+                    to={
+                      subItem.url === '/'
+                        ? '/$lang'
+                        : (`/$lang${subItem.url}` as '/$lang')
+                    }
+                    params={{ lang }}
+                    onClick={() => setOpenMobile(false)}
+                  >
                     {subItem.icon && <subItem.icon />}
                     <span>{subItem.title}</span>
                     {subItem.badge && <NavBadge>{subItem.badge}</NavBadge>}
@@ -134,6 +149,7 @@ function SidebarMenuCollapsedDropdown({
   item: NavCollapsible
   href: string
 }) {
+  const lang = useRouteLang()
   return (
     <SidebarMenuItem>
       <DropdownMenu>
@@ -156,7 +172,8 @@ function SidebarMenuCollapsedDropdown({
           {item.items.map((sub) => (
             <DropdownMenuItem key={`${sub.title}-${sub.url}`} asChild>
               <Link
-                to={sub.url}
+                to={sub.url === '/' ? '/$lang' : (`/$lang${sub.url}` as '/$lang')}
+                params={{ lang }}
                 className={`${checkIsActive(href, sub) ? 'bg-secondary' : ''}`}
               >
                 {sub.icon && <sub.icon />}

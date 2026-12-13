@@ -19,12 +19,14 @@ import {
 } from '@/components/ui/sidebar'
 import { SignOutDialog } from '@/components/sign-out-dialog'
 import { LoginDialog } from '@/components/login-dialog'
+import { useRouteLang } from '@/lib/locale-path'
 import { useTranslation } from 'react-i18next'
 
 export function NavUser() {
   const { isMobile } = useSidebar()
   const navigate = useNavigate()
   const { t } = useTranslation()
+  const lang = useRouteLang()
   const [open, setOpen] = useDialogState()
   const [loginOpen, setLoginOpen] = useDialogState()
   const { auth } = useAuthStore()
@@ -68,7 +70,9 @@ export function NavUser() {
                   {t('navUser.signIn')}
                 </DropdownMenuItem>
                 <DropdownMenuItem
-                  onClick={() => navigate({ to: '/sign-up' })}
+                  onClick={() =>
+                    navigate({ to: '/$lang/sign-up', params: { lang } })
+                  }
                 >
                   <UserRound />
                   {t('navUser.signUp')}
@@ -126,7 +130,7 @@ export function NavUser() {
               </DropdownMenuLabel>
               <DropdownMenuSeparator />
               <DropdownMenuItem asChild>
-                <Link to='/settings'>
+                <Link to='/$lang/settings' params={{ lang }}>
                   <BadgeCheck />
                   {t('navUser.profile')}
                 </Link>

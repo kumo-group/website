@@ -45,7 +45,10 @@ describe('ForgotPasswordForm', () => {
     await userEvent.click(continueButton)
 
     await vi.waitFor(() =>
-      expect(navigateMock).toHaveBeenCalledWith({ to: '/otp' })
+      expect(navigateMock).toHaveBeenCalledWith({
+        to: '/$lang/otp',
+        params: { lang: 'zh' },
+      })
     )
 
     // Form should reset on success

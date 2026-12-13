@@ -1,4 +1,5 @@
 import { Link } from '@tanstack/react-router'
+import { useRouteLang } from '@/lib/locale-path'
 import { Menu, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import {
@@ -11,6 +12,7 @@ import { Button } from '../ui/button'
 
 export function AppTitle() {
   const { setOpenMobile } = useSidebar()
+  const lang = useRouteLang()
   return (
     <SidebarMenu>
       <SidebarMenuItem>
@@ -21,7 +23,8 @@ export function AppTitle() {
         >
           <div>
             <Link
-              to='/'
+              to='/$lang'
+              params={{ lang }}
               onClick={() => setOpenMobile(false)}
               className='grid flex-1 text-start text-sm leading-tight'
             >

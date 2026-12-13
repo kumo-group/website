@@ -2,6 +2,8 @@ import { useTranslation } from 'react-i18next'
 import { useNavigate, useLocation } from '@tanstack/react-router'
 import { useAuthStore } from '@/stores/auth-store'
 import { siteConfig } from '@/config/site'
+import { isLang } from '@/i18n'
+import { stripLang } from '@/lib/locale-path'
 import { ConfirmDialog } from '@/components/confirm-dialog'
 
 interface SignOutDialogProps {
@@ -22,11 +24,17 @@ export function SignOutDialog({ open, onOpenChange }: SignOutDialogProps) {
     // account management...). When signing out from these, fall back to the
     // home page instead of leaving the guest on a member-only page.
     // Regular (public/browsable) pages keep the user in place.
+    const barePath = stripLang(location.pathname)
+    const lang = location.pathname.split('/')[1]
     const isMemberOnly = siteConfig.memberOnlyPrefixes.some((prefix) =>
-      location.pathname.startsWith(prefix)
+      barePath.startsWith(prefix)
     )
     if (isMemberOnly) {
-      navigate({ to: '/', replace: true })
+      navigate({
+        to: '/$lang',
+        params: { lang: isLang(lang) ? lang : 'zh' },
+        replace: true,
+      })
     }
   }
 

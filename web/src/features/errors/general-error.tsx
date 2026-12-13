@@ -1,4 +1,5 @@
 import { useNavigate, useRouter } from '@tanstack/react-router'
+import { useRouteLang } from '@/lib/locale-path'
 import { cn } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
 
@@ -10,6 +11,7 @@ export function GeneralError({
   className,
   minimal = false,
 }: GeneralErrorProps) {
+  const lang = useRouteLang()
   const navigate = useNavigate()
   const { history } = useRouter()
   return (
@@ -27,7 +29,9 @@ export function GeneralError({
             <Button variant='outline' onClick={() => history.go(-1)}>
               Go Back
             </Button>
-            <Button onClick={() => navigate({ to: '/' })}>Back to Home</Button>
+            <Button onClick={() => navigate({ to: '/$lang', params: { lang } })}>
+              Back to Home
+            </Button>
           </div>
         )}
       </div>

@@ -1,5 +1,6 @@
 import { useState, type JSX } from 'react'
 import { useLocation, useNavigate, Link } from '@tanstack/react-router'
+import { stripLang, useRouteLang } from '@/lib/locale-path'
 import { cn } from '@/lib/utils'
 import { buttonVariants } from '@/components/ui/button'
 import { ScrollArea } from '@/components/ui/scroll-area'
@@ -22,11 +23,16 @@ type SidebarNavProps = React.HTMLAttributes<HTMLElement> & {
 export function SidebarNav({ className, items, ...props }: SidebarNavProps) {
   const { pathname } = useLocation()
   const navigate = useNavigate()
-  const [val, setVal] = useState(pathname ?? '/settings')
+  const lang = useRouteLang()
+  const barePath = stripLang(pathname)
+  const [val, setVal] = useState(barePath ?? '/settings')
 
   const handleSelect = (e: string) => {
     setVal(e)
-    navigate({ to: e })
+    navigate({
+      to: e === '/' ? '/$lang' : (`/$lang${e}` as '/$lang'),
+      params: { lang },
+    })
   }
 
   return (
@@ -64,10 +70,13 @@ export function SidebarNav({ className, items, ...props }: SidebarNavProps) {
           {items.map((item) => (
             <Link
               key={item.href}
-              to={item.href}
+              to={
+                item.href === '/' ? '/$lang' : (`/$lang${item.href}` as '/$lang')
+              }
+              params={{ lang }}
               className={cn(
                 buttonVariants({ variant: 'ghost' }),
-                pathname === item.href
+                barePath === item.href
                   ? 'bg-muted hover:bg-accent'
                   : 'hover:bg-accent hover:underline',
                 'justify-start'

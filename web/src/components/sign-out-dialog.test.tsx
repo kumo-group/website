@@ -56,7 +56,11 @@ describe('SignOutDialog', () => {
     await userEvent.click(getByRole('button', { name: '退出登录' }))
 
     expect(reset).toHaveBeenCalledOnce()
-    expect(navigate).toHaveBeenCalledWith({ to: '/', replace: true })
+    expect(navigate).toHaveBeenCalledWith({
+      to: '/$lang',
+      params: { lang: 'zh' },
+      replace: true,
+    })
   })
 
   it('does not call reset or navigate when Cancel is clicked', async () => {

@@ -8,20 +8,31 @@ export const LANG_STORAGE_KEY = 'kumo_lang'
 export const SUPPORTED_LANGS = ['zh', 'en'] as const
 export type Lang = (typeof SUPPORTED_LANGS)[number]
 
-function detectLang(): Lang {
-  // 1. Persisted choice
-  const stored = localStorage.getItem(LANG_STORAGE_KEY)
-  if (stored && SUPPORTED_LANGS.includes(stored as Lang)) {
-    return stored as Lang
-  }
-  // 2. Browser language
+export function isLang(value: string | undefined): value is Lang {
+  return !!value && (SUPPORTED_LANGS as readonly string[]).includes(value)
+}
+
+function browserLang(): Lang {
   const nav = navigator.language.toLowerCase()
   if (nav.startsWith('zh')) return 'zh'
-  if (SUPPORTED_LANGS.includes(nav.slice(0, 2) as Lang)) {
-    return nav.slice(0, 2) as Lang
-  }
-  // 3. Site default
+  const code = nav.slice(0, 2)
+  if (isLang(code)) return code
   return siteConfig.defaultLang
+}
+
+/** Saved choice wins. Otherwise browser language, then the site default. Does not write storage. */
+export function detectInitialLang(): Lang {
+  const stored = localStorage.getItem(LANG_STORAGE_KEY)
+  if (isLang(stored ?? undefined)) return stored as Lang
+  return browserLang()
+}
+
+/** Apply the language from the URL. Does not persist a user choice. */
+export function applyRouteLang(lang: Lang) {
+  if (i18n.language !== lang) {
+    void i18n.changeLanguage(lang)
+  }
+  document.documentElement.lang = lang
 }
 
 export function setLang(lang: Lang) {
@@ -35,7 +46,7 @@ i18n.use(initReactI18next).init({
     zh: { translation: zh },
     en: { translation: en },
   },
-  lng: detectLang(),
+  lng: detectInitialLang(),
   fallbackLng: 'zh',
   interpolation: { escapeValue: false }, // React already escapes
 })

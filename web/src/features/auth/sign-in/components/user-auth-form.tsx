@@ -8,6 +8,7 @@ import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
 import { IconFacebook, IconGithub } from '@/assets/brand-icons'
 import { useAuthStore } from '@/stores/auth-store'
+import { useRouteLang } from '@/lib/locale-path'
 import { sleep, cn } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
 import {
@@ -54,6 +55,7 @@ export function UserAuthForm({
   const navigate = useNavigate()
   const { auth } = useAuthStore()
   const { t } = useTranslation()
+  const lang = useRouteLang()
   const formSchema = createFormSchema(t)
 
   const form = useForm<z.infer<typeof formSchema>>({
@@ -92,8 +94,16 @@ export function UserAuthForm({
         }
 
         // Page mode: redirect to the stored location or default to dashboard
-        const targetPath = redirectTo || '/'
-        navigate({ to: targetPath, replace: true })
+        const targetPath = redirectTo || `/${lang}`
+        const next = targetPath.startsWith('http')
+          ? new URL(targetPath).pathname
+          : targetPath
+        const bare = next.replace(/^\/(zh|en)(?=\/|$)/, '') || '/'
+        navigate({
+          to: bare === '/' ? '/$lang' : (`/$lang${bare}` as '/$lang'),
+          params: { lang },
+          replace: true,
+        })
 
         return t('authForm.welcomeBack', { name: mockUser.name })
       },
@@ -132,7 +142,8 @@ export function UserAuthForm({
               </FormControl>
               <FormMessage />
               <Link
-                to='/forgot-password'
+                to='/$lang/forgot-password'
+                params={{ lang }}
                 className='absolute inset-e-0 -top-0.5 text-sm font-medium text-muted-foreground hover:opacity-75'
               >
                 {t('authForm.forgotPassword')}

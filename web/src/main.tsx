@@ -9,6 +9,7 @@ import {
 import { RouterProvider, createRouter } from '@tanstack/react-router'
 import { toast } from 'sonner'
 import { useAuthStore } from '@/stores/auth-store'
+import { detectInitialLang, isLang } from '@/i18n'
 import { handleServerError } from '@/lib/handle-server-error'
 import '@/i18n'
 import { DirectionProvider } from './context/direction-provider'
@@ -56,13 +57,26 @@ const queryClient = new QueryClient({
           toast.error('Session expired!')
           useAuthStore.getState().auth.reset()
           const redirect = `${router.history.location.href}`
-          router.navigate({ to: '/sign-in', search: { redirect } })
+          const currentLang = router.history.location.pathname.split('/')[1]
+          const lang = isLang(currentLang) ? currentLang : detectInitialLang()
+          router.navigate({
+            to: '/$lang/sign-in',
+            params: { lang },
+            search: { redirect },
+          })
         }
         if (error.response?.status === 500) {
           toast.error('Internal Server Error!')
           // Only navigate to error page in production to avoid disrupting HMR in development
           if (import.meta.env.PROD) {
-            router.navigate({ to: '/500' })
+            router.navigate({
+              to: '/$lang/500',
+              params: {
+                lang: isLang(router.history.location.pathname.split('/')[1])
+                  ? router.history.location.pathname.split('/')[1]
+                  : detectInitialLang(),
+              },
+            })
           }
         }
         if (error.response?.status === 403) {

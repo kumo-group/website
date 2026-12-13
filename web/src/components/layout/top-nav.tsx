@@ -1,4 +1,5 @@
 import { Link } from '@tanstack/react-router'
+import { useRouteLang } from '@/lib/locale-path'
 import { Menu } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
@@ -19,6 +20,7 @@ type TopNavProps = React.HTMLAttributes<HTMLElement> & {
 }
 
 export function TopNav({ className, links, ...props }: TopNavProps) {
+  const lang = useRouteLang()
   return (
     <>
       <DropdownMenu modal={false}>
@@ -36,7 +38,8 @@ export function TopNav({ className, links, ...props }: TopNavProps) {
           {links.map(({ title, href, isActive, disabled }) => (
             <DropdownMenuItem key={`${title}-${href}`} asChild>
               <Link
-                to={href}
+                to={href === '/' ? '/$lang' : (`/$lang${href}` as '/$lang')}
+                params={{ lang }}
                 className={!isActive ? 'text-muted-foreground' : ''}
                 disabled={disabled}
               >
@@ -57,7 +60,8 @@ export function TopNav({ className, links, ...props }: TopNavProps) {
         {links.map(({ title, href, isActive, disabled }) => (
           <Link
             key={`${title}-${href}`}
-            to={href}
+            to={href === '/' ? '/$lang' : (`/$lang${href}` as '/$lang')}
+            params={{ lang }}
             disabled={disabled}
             className={`shrink-0 whitespace-nowrap text-sm font-medium transition-colors hover:text-primary ${isActive ? '' : 'text-muted-foreground'}`}
           >

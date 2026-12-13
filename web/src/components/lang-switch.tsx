@@ -1,7 +1,8 @@
 import { Check, Languages } from 'lucide-react'
-import { useTranslation } from 'react-i18next'
+import { useNavigate, useRouterState } from '@tanstack/react-router'
 import { cn } from '@/lib/utils'
 import { setLang, SUPPORTED_LANGS, type Lang } from '@/i18n'
+import { stripLang, useRouteLang } from '@/lib/locale-path'
 import { Button } from '@/components/ui/button'
 import {
   DropdownMenu,
@@ -16,8 +17,19 @@ const LANG_LABELS: Record<Lang, string> = {
 }
 
 export function LangSwitch() {
-  const { i18n } = useTranslation()
-  const current = (i18n.language?.slice(0, 2) ?? 'zh') as Lang
+  const navigate = useNavigate()
+  const pathname = useRouterState({ select: (state) => state.location.pathname })
+  const current = useRouteLang()
+
+  const switchTo = (lang: Lang) => {
+    if (lang === current) return
+    setLang(lang)
+    const rest = stripLang(pathname)
+    void navigate({
+      to: rest === '/' ? '/$lang' : (`/$lang${rest}` as '/$lang'),
+      params: { lang },
+    })
+  }
 
   return (
     <DropdownMenu modal={false}>
@@ -29,7 +41,7 @@ export function LangSwitch() {
       </DropdownMenuTrigger>
       <DropdownMenuContent align='end'>
         {SUPPORTED_LANGS.map((lang) => (
-          <DropdownMenuItem key={lang} onClick={() => setLang(lang)}>
+          <DropdownMenuItem key={lang} onClick={() => switchTo(lang)}>
             {LANG_LABELS[lang]}
             <Check
               size={14}

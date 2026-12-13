@@ -1,4 +1,5 @@
 import { Link } from '@tanstack/react-router'
+import { useRouteLang } from '@/lib/locale-path'
 import {
   Card,
   CardContent,
@@ -11,6 +12,7 @@ import { AuthLayout } from '../auth-layout'
 import { SignUpForm } from './components/sign-up-form'
 
 export function SignUp() {
+  const lang = useRouteLang()
   return (
     <AuthLayout>
       <Card className='max-w-sm gap-4'>
@@ -22,7 +24,8 @@ export function SignUp() {
             Enter your email and password to create an account. <br />
             Already have an account?{' '}
             <Link
-              to='/sign-in'
+              to='/$lang/sign-in'
+              params={{ lang }}
               className='underline underline-offset-4 hover:text-primary'
             >
               Sign In

@@ -1,4 +1,5 @@
 import { Link } from '@tanstack/react-router'
+import { useRouteLang } from '@/lib/locale-path'
 import { KumoLogo } from '@/components/brand/kumo-brand'
 import { cn } from '@/lib/utils'
 import dashboardDark from './assets/dashboard-dark.png'
@@ -6,6 +7,7 @@ import dashboardLight from './assets/dashboard-light.png'
 import { UserAuthForm } from './components/user-auth-form'
 
 export function SignIn2() {
+  const lang = useRouteLang()
   return (
     <div className='relative container grid h-svh flex-col items-center justify-center lg:max-w-none lg:grid-cols-2 lg:px-0'>
       <div className='lg:p-8'>
@@ -22,7 +24,8 @@ export function SignIn2() {
               <br className='max-sm:hidden' /> your account. Don't have an
               account?{' '}
               <Link
-                to='/sign-up'
+                to='/$lang/sign-up'
+                params={{ lang }}
                 className='text-nowrap underline underline-offset-4 hover:text-primary'
               >
                 Sign Up

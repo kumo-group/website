@@ -14,7 +14,7 @@ import { Separator } from '@/components/ui/separator'
 import { Main } from '@/components/layout/main'
 import { apps } from './data/apps'
 
-const route = getRouteApi('/_authenticated/apps/')
+const route = getRouteApi('/$lang/_authenticated/apps/')
 
 type AppType = 'all' | 'connected' | 'notConnected'
 

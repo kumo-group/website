@@ -1,4 +1,5 @@
 import { Link, useSearch } from '@tanstack/react-router'
+import { useRouteLang } from '@/lib/locale-path'
 import {
   Card,
   CardContent,
@@ -11,7 +12,8 @@ import { AuthLayout } from '../auth-layout'
 import { UserAuthForm } from './components/user-auth-form'
 
 export function SignIn() {
-  const { redirect } = useSearch({ from: '/(auth)/sign-in' })
+  const { redirect } = useSearch({ from: '/$lang/(auth)/sign-in' })
+  const lang = useRouteLang()
 
   return (
     <AuthLayout>
@@ -23,7 +25,8 @@ export function SignIn() {
             <br className='max-sm:hidden' /> your account. Don't have an
             account?{' '}
             <Link
-              to='/sign-up'
+              to='/$lang/sign-up'
+              params={{ lang }}
               className='text-nowrap underline underline-offset-4 hover:text-primary'
             >
               Sign Up

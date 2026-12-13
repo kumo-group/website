@@ -12,7 +12,6 @@ import { TopNav } from '@/components/layout/top-nav'
 import { Search } from '@/components/search'
 import { ThemeSwitch } from '@/components/theme-switch'
 import { ConfigDrawer } from '@/components/config-drawer'
-import { ProfileDropdown } from '@/components/profile-dropdown'
 
 
 type AuthenticatedLayoutProps = {
@@ -62,7 +61,6 @@ export function AuthenticatedLayout({ children }: AuthenticatedLayoutProps) {
               <Search />
               <ThemeSwitch />
               <ConfigDrawer />
-              <ProfileDropdown />
             </Header>
             {children ?? <Outlet />}
           </SidebarInset>

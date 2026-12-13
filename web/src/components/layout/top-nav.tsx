@@ -49,7 +49,7 @@ export function TopNav({ className, links, ...props }: TopNavProps) {
 
       <nav
         className={cn(
-          'hidden min-w-0 flex-1 items-center gap-4 overflow-x-auto whitespace-nowrap lg:flex xl:gap-6',
+          'hidden flex-none items-center gap-3 whitespace-nowrap lg:flex xl:gap-4',
           className
         )}
         {...props}

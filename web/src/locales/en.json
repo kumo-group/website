@@ -1,7 +1,9 @@
 {
   "common": {
     "cancel": "取消",
-    "confirm": "确认"
+    "confirm": "确认",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password"
   },
   "navUser": {
     "guest": "游客",
@@ -25,6 +27,39 @@
     "emailRequired": "请输入邮箱。",
     "passwordRequired": "请输入密码。",
     "passwordTooShort": "密码至少 7 位。"
+  },
+  "signUp": {
+    "title": "Create an account",
+    "description": "Fill in the form to register.",
+    "hasAccount": "Already have an account?",
+    "signIn": "Sign in",
+    "closed": "Registration is not open.",
+    "unsupportedPasswordRule": "This password rule cannot be used on the sign-up page.",
+    "username": "Username",
+    "displayName": "Display name",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "email": "Email",
+    "emailPlaceholder": "name@example.com",
+    "emailCode": "Email verification code",
+    "sendCode": "Send code",
+    "sendingCode": "Sending...",
+    "codeSent": "Verification code sent. Check your email.",
+    "agreement": "I have read and agree to the terms",
+    "submit": "Sign up",
+    "submitting": "Signing up...",
+    "created": "Account created.",
+    "usernameRequired": "Please enter a username.",
+    "displayNameRequired": "Please enter a display name.",
+    "passwordRequired": "Please enter a password.",
+    "passwordTooShort": "Password must be at least {{count}} characters.",
+    "confirmRequired": "Please confirm your password.",
+    "passwordMismatch": "Passwords do not match.",
+    "emailRequired": "Please enter your email.",
+    "emailInvalid": "Please enter a valid email.",
+    "codeRequired": "Enter the 6-digit verification code.",
+    "agreementRequired": "Please accept the terms.",
+    "requestFailed": "Request failed. Try again later."
   },
   "loginDialog": {
     "title": "登录",

@@ -1,4 +1,4 @@
-import { Link, useNavigate } from '@tanstack/react-router'
+import { Link } from '@tanstack/react-router'
 import { BadgeCheck, LogIn, LogOut, UserRound } from 'lucide-react'
 import useDialogState from '@/hooks/use-dialog-state'
 import { useAuthStore } from '@/stores/auth-store'
@@ -19,16 +19,17 @@ import {
 } from '@/components/ui/sidebar'
 import { SignOutDialog } from '@/components/sign-out-dialog'
 import { LoginDialog } from '@/components/login-dialog'
+import { SignUpDialog } from '@/components/sign-up-dialog'
 import { useRouteLang } from '@/lib/locale-path'
 import { useTranslation } from 'react-i18next'
 
 export function NavUser() {
   const { isMobile } = useSidebar()
-  const navigate = useNavigate()
   const { t } = useTranslation()
   const lang = useRouteLang()
   const [open, setOpen] = useDialogState()
   const [loginOpen, setLoginOpen] = useDialogState()
+  const [signUpOpen, setSignUpOpen] = useDialogState()
   const { auth } = useAuthStore()
   const user = auth.user
 
@@ -69,11 +70,7 @@ export function NavUser() {
                   <LogIn />
                   {t('navUser.signIn')}
                 </DropdownMenuItem>
-                <DropdownMenuItem
-                  onClick={() =>
-                    navigate({ to: '/$lang/sign-up', params: { lang } })
-                  }
-                >
+                <DropdownMenuItem onClick={() => setSignUpOpen(true)}>
                   <UserRound />
                   {t('navUser.signUp')}
                 </DropdownMenuItem>
@@ -83,6 +80,14 @@ export function NavUser() {
         </SidebarMenu>
 
         <LoginDialog open={!!loginOpen} onOpenChange={setLoginOpen} />
+        <SignUpDialog
+          open={!!signUpOpen}
+          onOpenChange={setSignUpOpen}
+          onRegistered={() => {
+            setSignUpOpen(false)
+            setLoginOpen(true)
+          }}
+        />
       </>
     )
   }

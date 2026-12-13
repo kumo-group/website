@@ -28,7 +28,7 @@ export const Route = createRootRouteWithContext<{
         <Toaster duration={5000} />
         {import.meta.env.MODE === 'development' && (
           <>
-            <ReactQueryDevtools buttonPosition='bottom-left' />
+            <ReactQueryDevtools buttonPosition='top-left' />
             <TanStackRouterDevtools position='bottom-right' />
           </>
         )}

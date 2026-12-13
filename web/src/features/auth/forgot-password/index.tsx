@@ -1,5 +1,4 @@
-import { Link } from '@tanstack/react-router'
-import { useRouteLang } from '@/lib/locale-path'
+import { OpenSignUpButton } from '@/components/open-sign-up-button'
 import {
   Card,
   CardContent,
@@ -12,7 +11,6 @@ import { AuthLayout } from '../auth-layout'
 import { ForgotPasswordForm } from './components/forgot-password-form'
 
 export function ForgotPassword() {
-  const lang = useRouteLang()
   return (
     <AuthLayout>
       <Card className='max-w-sm gap-4 sm:min-w-sm'>
@@ -31,13 +29,9 @@ export function ForgotPassword() {
         <CardFooter>
           <p className='mx-auto px-8 text-center text-sm text-balance text-muted-foreground'>
             Don't have an account?{' '}
-            <Link
-              to='/$lang/sign-up'
-              params={{ lang }}
-              className='underline underline-offset-4 hover:text-primary'
-            >
+            <OpenSignUpButton className='underline underline-offset-4 hover:text-primary'>
               Sign up
-            </Link>
+            </OpenSignUpButton>
             .
           </p>
         </CardFooter>

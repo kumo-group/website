@@ -121,10 +121,6 @@ export const siteConfig = {
                 url: '/sign-in-2',
               },
               {
-                title: 'Sign Up',
-                url: '/sign-up',
-              },
-              {
                 title: 'Forgot Password',
                 url: '/forgot-password',
               },

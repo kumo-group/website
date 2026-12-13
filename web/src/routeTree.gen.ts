@@ -24,7 +24,6 @@ import { Route as Langerrors500RouteImport } from './routes/$lang/(errors)/500'
 import { Route as Langerrors404RouteImport } from './routes/$lang/(errors)/404'
 import { Route as Langerrors403RouteImport } from './routes/$lang/(errors)/403'
 import { Route as Langerrors401RouteImport } from './routes/$lang/(errors)/401'
-import { Route as LangauthSignUpRouteImport } from './routes/$lang/(auth)/sign-up'
 import { Route as LangauthSignIn2RouteImport } from './routes/$lang/(auth)/sign-in-2'
 import { Route as LangauthSignInRouteImport } from './routes/$lang/(auth)/sign-in'
 import { Route as LangauthOtpRouteImport } from './routes/$lang/(auth)/otp'
@@ -119,11 +118,6 @@ const Langerrors403Route = Langerrors403RouteImport.update({
 const Langerrors401Route = Langerrors401RouteImport.update({
   id: '/(errors)/401',
   path: '/401',
-  getParentRoute: () => LangRouteRoute,
-} as any)
-const LangauthSignUpRoute = LangauthSignUpRouteImport.update({
-  id: '/(auth)/sign-up',
-  path: '/sign-up',
   getParentRoute: () => LangRouteRoute,
 } as any)
 const LangauthSignIn2Route = LangauthSignIn2RouteImport.update({
@@ -227,7 +221,6 @@ export interface FileRoutesByFullPath {
   '/$lang/otp': typeof LangauthOtpRoute
   '/$lang/sign-in': typeof LangauthSignInRoute
   '/$lang/sign-in-2': typeof LangauthSignIn2Route
-  '/$lang/sign-up': typeof LangauthSignUpRoute
   '/$lang/401': typeof Langerrors401Route
   '/$lang/403': typeof Langerrors403Route
   '/$lang/404': typeof Langerrors404Route
@@ -259,7 +252,6 @@ export interface FileRoutesByTo {
   '/$lang/otp': typeof LangauthOtpRoute
   '/$lang/sign-in': typeof LangauthSignInRoute
   '/$lang/sign-in-2': typeof LangauthSignIn2Route
-  '/$lang/sign-up': typeof LangauthSignUpRoute
   '/$lang/401': typeof Langerrors401Route
   '/$lang/403': typeof Langerrors403Route
   '/$lang/404': typeof Langerrors404Route
@@ -293,7 +285,6 @@ export interface FileRoutesById {
   '/$lang/(auth)/otp': typeof LangauthOtpRoute
   '/$lang/(auth)/sign-in': typeof LangauthSignInRoute
   '/$lang/(auth)/sign-in-2': typeof LangauthSignIn2Route
-  '/$lang/(auth)/sign-up': typeof LangauthSignUpRoute
   '/$lang/(errors)/401': typeof Langerrors401Route
   '/$lang/(errors)/403': typeof Langerrors403Route
   '/$lang/(errors)/404': typeof Langerrors404Route
@@ -328,7 +319,6 @@ export interface FileRouteTypes {
     | '/$lang/otp'
     | '/$lang/sign-in'
     | '/$lang/sign-in-2'
-    | '/$lang/sign-up'
     | '/$lang/401'
     | '/$lang/403'
     | '/$lang/404'
@@ -360,7 +350,6 @@ export interface FileRouteTypes {
     | '/$lang/otp'
     | '/$lang/sign-in'
     | '/$lang/sign-in-2'
-    | '/$lang/sign-up'
     | '/$lang/401'
     | '/$lang/403'
     | '/$lang/404'
@@ -393,7 +382,6 @@ export interface FileRouteTypes {
     | '/$lang/(auth)/otp'
     | '/$lang/(auth)/sign-in'
     | '/$lang/(auth)/sign-in-2'
-    | '/$lang/(auth)/sign-up'
     | '/$lang/(errors)/401'
     | '/$lang/(errors)/403'
     | '/$lang/(errors)/404'
@@ -529,13 +517,6 @@ declare module '@tanstack/react-router' {
       path: '/401'
       fullPath: '/$lang/401'
       preLoaderRoute: typeof Langerrors401RouteImport
-      parentRoute: typeof LangRouteRoute
-    }
-    '/$lang/(auth)/sign-up': {
-      id: '/$lang/(auth)/sign-up'
-      path: '/sign-up'
-      fullPath: '/$lang/sign-up'
-      preLoaderRoute: typeof LangauthSignUpRouteImport
       parentRoute: typeof LangRouteRoute
     }
     '/$lang/(auth)/sign-in-2': {
@@ -727,7 +708,6 @@ interface LangRouteRouteChildren {
   LangauthOtpRoute: typeof LangauthOtpRoute
   LangauthSignInRoute: typeof LangauthSignInRoute
   LangauthSignIn2Route: typeof LangauthSignIn2Route
-  LangauthSignUpRoute: typeof LangauthSignUpRoute
   Langerrors401Route: typeof Langerrors401Route
   Langerrors403Route: typeof Langerrors403Route
   Langerrors404Route: typeof Langerrors404Route
@@ -741,7 +721,6 @@ const LangRouteRouteChildren: LangRouteRouteChildren = {
   LangauthOtpRoute: LangauthOtpRoute,
   LangauthSignInRoute: LangauthSignInRoute,
   LangauthSignIn2Route: LangauthSignIn2Route,
-  LangauthSignUpRoute: LangauthSignUpRoute,
   Langerrors401Route: Langerrors401Route,
   Langerrors403Route: Langerrors403Route,
   Langerrors404Route: Langerrors404Route,

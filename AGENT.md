@@ -47,7 +47,7 @@ Vite 8、React 19、TypeScript、Tailwind 4、shadcn/ui（Radix，组件在 `web
 
 登录是 mock：任意合法邮箱 + 至少 7 位密码即成功，不校验账号。成功后名字固定为「钢铁侠」，邮箱用用户输入的。没有真实后端。
 
-- 默认游客。左下角显示「游客 / 未登录」。菜单：登录（弹窗，不离开当前页）、注册（去 `/$lang/sign-up`）。
+- 默认游客。左下角显示「游客 / 未登录」。菜单：登录和注册都是弹窗，不离开当前页。注册成功后关掉注册框并打开登录框。点关闭可随时关掉，失败也不跳转。没有 `/$lang/sign-up` 页面，中英都一样。登录页、双栏登录页、忘记密码页上的注册入口也是这个弹窗。
 - 登录后左下角变成名字和邮箱。菜单：个人资料（`/$lang/settings`）、退出登录。
 - 退出：清 `auth-store` 和 token cookie。普通页面停在原地并回到游客。当前页去掉语言前缀后，命中 `siteConfig.memberOnlyPrefixes`（现在只有 `/settings`）则回该语言首页。
 - `/$lang/sign-in` 页面保留，给直接访问和以后的 OAuth。弹窗复用 `UserAuthForm`，传入 `onSuccess` 时不跳转。
@@ -65,11 +65,13 @@ Vite 8、React 19、TypeScript、Tailwind 4、shadcn/ui（Radix，组件在 `web
 
 - `/{lang}` 已接上。公开页预渲染 / TanStack Start、hreflang、给搜索引擎的真实 HTML 还没有。纯前端阶段，不执行 JS 的抓取器停在 `/` 时看不到语言跳转。
 - 英文站内容页还没有。`en.json` 除导航标题外仍是中文。
-- 注册、忘记密码、OTP 仍是旧界面，没有按下面的 Casdoor 方案改完。登录弹窗仍是本地 mock。
+- 忘记密码、OTP 仍是旧界面。登录弹窗仍是本地 mock。注册页已按下面的 Casdoor 方案接上。
 - 路由守卫还没做：未登录仍可打开设置等页面，只是退出时会从会员页回首页。
 - 演示页（tasks、apps、chats、users）和侧栏里的 Auth / Errors 入口还在。
 
-## Casdoor 身份（方案已定，代码未改）
+## Casdoor 身份
+
+注册页已按本节实现：前端 mock 配置，文案在 `locales` 的 `signUp.*`。登录页和 Go 配置接口还没做。旧的登录弹窗仍是本地 mock。
 
 身份中心是私有部署的官方 Casdoor，不改它的源码。测试实例：`https://auth.kumose.cc`，组织 `kmember`，应用 `kmemberapp`。组织名和应用名是下游部署配置，不写死在页面里，也不由用户填写。
 

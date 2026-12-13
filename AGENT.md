@@ -113,6 +113,7 @@ Client Secret 只在 Go 上。前端不换 token，也不保存权限。当前�
 
 ## 改代码时
 
+- 新建 Go 文件时，先复制 `server/template/template.go`，把 `package xxxxxxx` 改成目标包名，再写内容。不要从空文件写起，文件头的版权和 Apache 2.0 声明保留。
 - 导航、组、会员页回退规则改 `web/src/config/site.ts`。
 - 通用界面文案改 `web/src/locales/*.json`，组件用 `t()`。
 - 新页面放进 `web/src/routes/$lang/`，`href` 不要自己加 `/zh`。

@@ -1,0 +1,197 @@
+{
+  "repository": "https://github.com/kasdoor/kasdoor",
+  "ref": "main",
+  "license": "Apache-2.0",
+  "imported_at": "2026-12-13T00:22:46.118014+00:00",
+  "assets": [
+    {
+      "category": "brand",
+      "source": "web/public/brand/favicon.ico",
+      "destination": "brand/favicon.ico",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/brand/favicon.ico",
+      "sha": "4e8aa4c29f09d334286446ebf9c921830591db92",
+      "size": 14918,
+      "status": "downloaded"
+    },
+    {
+      "category": "brand",
+      "source": "web/public/brand/favicon.png",
+      "destination": "brand/favicon.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/brand/favicon.png",
+      "sha": "e99526a084bf3895cd7a3b77c6016b40de364f94",
+      "size": 9116,
+      "status": "downloaded"
+    },
+    {
+      "category": "brand",
+      "source": "web/public/brand/favicon_w.png",
+      "destination": "brand/favicon_w.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/brand/favicon_w.png",
+      "sha": "9180512f0c3fbe20811d54e12c2008afca394400",
+      "size": 11076,
+      "status": "downloaded"
+    },
+    {
+      "category": "brand",
+      "source": "web/public/brand/kumo_logo.svg",
+      "destination": "brand/kumo_logo.svg",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/brand/kumo_logo.svg",
+      "sha": "f733843048b632530c5e6f730975e76dad864c15",
+      "size": 54789,
+      "status": "downloaded"
+    },
+    {
+      "category": "brand",
+      "source": "web/public/brand/logo.png",
+      "destination": "brand/logo.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/brand/logo.png",
+      "sha": "05dda8a09429d4ae6cb2935141fe3d07b584c355",
+      "size": 47805,
+      "status": "downloaded"
+    },
+    {
+      "category": "brand",
+      "source": "web/public/brand/logo192.png",
+      "destination": "brand/logo192.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/brand/logo192.png",
+      "sha": "39a35a7a00a6d8943cf2e96b6daecb702cc755ac",
+      "size": 9039,
+      "status": "downloaded"
+    },
+    {
+      "category": "brand",
+      "source": "web/public/brand/logo512.png",
+      "destination": "brand/logo512.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/brand/logo512.png",
+      "sha": "a2e8a6fe36d5ac98f81ea8b34afbc0a8eb41578c",
+      "size": 38216,
+      "status": "downloaded"
+    },
+    {
+      "category": "brand",
+      "source": "web/public/images/kumo_logo_d1185x256.png",
+      "destination": "brand/kumo_logo_d1185x256.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/images/kumo_logo_d1185x256.png",
+      "sha": "adbabe2396bc70ac47f799180e9181c257ff6c70",
+      "size": 41935,
+      "status": "downloaded"
+    },
+    {
+      "category": "brand",
+      "source": "web/public/images/kumo_logo_k1185x256.png",
+      "destination": "brand/kumo_logo_k1185x256.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/images/kumo_logo_k1185x256.png",
+      "sha": "129fbe49a435657a0589a6373d9face5d1275d15",
+      "size": 35210,
+      "status": "downloaded"
+    },
+    {
+      "category": "illustrations",
+      "source": "web/public/img/admin.webp",
+      "destination": "illustrations/admin.webp",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/img/admin.webp",
+      "sha": "7a7684a2534eb8fcc98ce0f084c4804dd8da6405",
+      "size": 78100,
+      "status": "downloaded"
+    },
+    {
+      "category": "illustrations",
+      "source": "web/public/images/applications.png",
+      "destination": "illustrations/applications.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/images/applications.png",
+      "sha": "e4748dca59d8017db3984b224c2555ad21f61592",
+      "size": 123644,
+      "status": "downloaded"
+    },
+    {
+      "category": "illustrations",
+      "source": "web/public/images/organizations.png",
+      "destination": "illustrations/organizations.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/images/organizations.png",
+      "sha": "302aabf0304f39c55b736a27f42afe3bf818c4c7",
+      "size": 194260,
+      "status": "downloaded"
+    },
+    {
+      "category": "illustrations",
+      "source": "web/public/images/providers.png",
+      "destination": "illustrations/providers.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/images/providers.png",
+      "sha": "4b026ab84dc2d887edbc9c2e8b8e5564ee8e3803",
+      "size": 137070,
+      "status": "downloaded"
+    },
+    {
+      "category": "illustrations",
+      "source": "web/public/images/users.png",
+      "destination": "illustrations/users.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/images/users.png",
+      "sha": "747da9c35aad76a730f63f8208cfe6fbf51a85f3",
+      "size": 116717,
+      "status": "downloaded"
+    },
+    {
+      "category": "illustrations",
+      "source": "web/public/images/mfa_radius.png",
+      "destination": "illustrations/mfa_radius.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/images/mfa_radius.png",
+      "sha": "c455cce1ba3d5bfe0d74102fe2f7a166497a196c",
+      "size": 23095,
+      "status": "downloaded"
+    },
+    {
+      "category": "illustrations",
+      "source": "web/public/images/photo.jpg",
+      "destination": "illustrations/photo.jpg",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/images/photo.jpg",
+      "sha": "6b7e966dea25020cdef6f41cd5762bae7c4b73f9",
+      "size": 3172,
+      "status": "downloaded"
+    },
+    {
+      "category": "ui",
+      "source": "web/public/img/avatar.png",
+      "destination": "ui/avatar.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/img/avatar.png",
+      "sha": "79322e1537afd23506ded57325747743e00b37a8",
+      "size": 38601,
+      "status": "downloaded"
+    },
+    {
+      "category": "ui",
+      "source": "web/public/images/avatar.png",
+      "destination": "ui/avatar.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/images/avatar.png",
+      "sha": "15f1d54afd09bfdb554ebda6db0ac29ed59a153a",
+      "size": 30966,
+      "status": "existing"
+    },
+    {
+      "category": "ui",
+      "source": "web/public/images/no_portrait.png",
+      "destination": "ui/no_portrait.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/images/no_portrait.png",
+      "sha": "a5509e17ba960a02e721b1d0129891876a887f6d",
+      "size": 866,
+      "status": "downloaded"
+    },
+    {
+      "category": "ui",
+      "source": "web/public/images/captcha_default.png",
+      "destination": "ui/captcha_default.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/images/captcha_default.png",
+      "sha": "9d1c43313c712cd7db1237b9d50ad5dab651a3d1",
+      "size": 19056,
+      "status": "downloaded"
+    },
+    {
+      "category": "ui",
+      "source": "web/public/images/email_default.png",
+      "destination": "ui/email_default.png",
+      "source_url": "https://github.com/kasdoor/kasdoor/blob/main/web/public/images/email_default.png",
+      "sha": "e265d5f308cd9887149e6f8d3ab8348d35852077",
+      "size": 11920,
+      "status": "downloaded"
+    }
+  ]
+}

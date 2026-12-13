@@ -19,10 +19,12 @@ import {
 } from '@/components/ui/sidebar'
 import { SignOutDialog } from '@/components/sign-out-dialog'
 import { LoginDialog } from '@/components/login-dialog'
+import { useTranslation } from 'react-i18next'
 
 export function NavUser() {
   const { isMobile } = useSidebar()
   const navigate = useNavigate()
+  const { t } = useTranslation()
   const [open, setOpen] = useDialogState()
   const [loginOpen, setLoginOpen] = useDialogState()
   const { auth } = useAuthStore()
@@ -46,9 +48,9 @@ export function NavUser() {
                     </AvatarFallback>
                   </Avatar>
                   <div className='grid flex-1 text-start text-sm leading-tight'>
-                    <span className='truncate font-semibold'>游客</span>
+                    <span className='truncate font-semibold'>{t('navUser.guest')}</span>
                     <span className='truncate text-xs text-muted-foreground'>
-                      未登录
+                      {t('navUser.notSignedIn')}
                     </span>
                   </div>
                 </SidebarMenuButton>
@@ -63,13 +65,13 @@ export function NavUser() {
                   onClick={() => setLoginOpen(true)}
                 >
                   <LogIn />
-                  登录
+                  {t('navUser.signIn')}
                 </DropdownMenuItem>
                 <DropdownMenuItem
                   onClick={() => navigate({ to: '/sign-up' })}
                 >
                   <UserRound />
-                  注册
+                  {t('navUser.signUp')}
                 </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
@@ -126,7 +128,7 @@ export function NavUser() {
               <DropdownMenuItem asChild>
                 <Link to='/settings'>
                   <BadgeCheck />
-                  个人资料
+                  {t('navUser.profile')}
                 </Link>
               </DropdownMenuItem>
               <DropdownMenuSeparator />
@@ -135,7 +137,7 @@ export function NavUser() {
                 onClick={() => setOpen(true)}
               >
                 <LogOut />
-                退出登录
+                {t('navUser.signOut')}
               </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>

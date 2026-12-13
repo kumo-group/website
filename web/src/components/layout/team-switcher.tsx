@@ -1,4 +1,5 @@
 import { type ElementType } from 'react'
+import { useTranslation } from 'react-i18next'
 import { ChevronsUpDown, Plus } from 'lucide-react'
 import { KumoIcon, KumoLogo } from '@/components/brand/kumo-brand'
 import { cn } from '@/lib/utils'
@@ -27,6 +28,7 @@ type TeamSwitcherProps = {
 }
 
 export function TeamSwitcher({ teams }: TeamSwitcherProps) {
+  const { t } = useTranslation()
   const { isMobile, state } = useSidebar()
   const collapsed = state === 'collapsed'
 
@@ -64,7 +66,7 @@ export function TeamSwitcher({ teams }: TeamSwitcherProps) {
             sideOffset={4}
           >
             <DropdownMenuLabel className='text-xs text-muted-foreground'>
-              Teams
+              {t('teamSwitcher.teams')}
             </DropdownMenuLabel>
             {teams.map((team, index) => (
               <DropdownMenuItem
@@ -83,7 +85,9 @@ export function TeamSwitcher({ teams }: TeamSwitcherProps) {
               <div className='flex size-6 items-center justify-center rounded-md border bg-background'>
                 <Plus className='size-4' />
               </div>
-              <div className='font-medium text-muted-foreground'>Add team</div>
+              <div className='font-medium text-muted-foreground'>
+                {t('teamSwitcher.addTeam')}
+              </div>
             </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>

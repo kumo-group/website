@@ -1,0 +1,46 @@
+{
+  "common": {
+    "cancel": "取消",
+    "confirm": "确认"
+  },
+  "navUser": {
+    "guest": "游客",
+    "notSignedIn": "未登录",
+    "signIn": "登录",
+    "signUp": "注册",
+    "profile": "个人资料",
+    "signOut": "退出登录",
+    "signOutTitle": "退出登录",
+    "signOutDesc": "确定要退出吗？退出后需要重新登录才能访问你的账户。"
+  },
+  "authForm": {
+    "email": "邮箱",
+    "emailPlaceholder": "name@example.com",
+    "password": "密码",
+    "signIn": "登录",
+    "signInLoading": "登录中...",
+    "welcomeBack": "欢迎回来，{{name}}！",
+    "forgotPassword": "忘记密码？",
+    "orContinueWith": "或使用以下方式登录",
+    "emailRequired": "请输入邮箱。",
+    "passwordRequired": "请输入密码。",
+    "passwordTooShort": "密码至少 7 位。"
+  },
+  "loginDialog": {
+    "title": "登录",
+    "desc": "登录后即可访问会员功能。"
+  },
+  "teamSwitcher": {
+    "teams": "组",
+    "addTeam": "添加组"
+  },
+  "nav": {
+    "market": "Market",
+    "directory": "Directory",
+    "leads": "Leads",
+    "tenders": "Tenders",
+    "analytics": "Analytics",
+    "alliance": "Steel Alliance",
+    "contact": "Contact"
+  }
+}

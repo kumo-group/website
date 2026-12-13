@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next'
 import {
   Dialog,
   DialogContent,
@@ -18,14 +19,14 @@ type LoginDialogProps = {
  * without any navigation.
  */
 export function LoginDialog({ open, onOpenChange }: LoginDialogProps) {
+  const { t } = useTranslation()
+
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className='sm:max-w-sm'>
         <DialogHeader>
-          <DialogTitle>登录</DialogTitle>
-          <DialogDescription>
-            登录后即可访问会员功能。
-          </DialogDescription>
+          <DialogTitle>{t('loginDialog.title')}</DialogTitle>
+          <DialogDescription>{t('loginDialog.desc')}</DialogDescription>
         </DialogHeader>
         <UserAuthForm onSuccess={() => onOpenChange(false)} />
       </DialogContent>
